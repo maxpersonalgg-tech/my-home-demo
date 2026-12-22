@@ -1,0 +1,468 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Home — Property Details &amp; Lawyer Report</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#0F6B4B',
+        'warning': '#D97706',
+        'pin-rent': '#FACC15',
+        'pin-selected': '#DC2626',
+        'pin-ring': '#F87171',
+        'bird-navy': '#0F172A',
+        'bird-slate': '#1E293B',
+        'lion-cream': '#FEF3C7',
+        'light-primary': '#005137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6B4B',
+        'light-on-primary-container': '#97E9C0',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#76302F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#934745',
+        'light-on-tertiary-container': '#FFCCC8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D7DBD6',
+        'light-surface-bright': '#F7FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A72',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#86D7AF',
+        'dark-primary': '#86D7AF',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#0F6B4B',
+        'dark-on-primary-container': '#97E9C0',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB3AF',
+        'dark-on-tertiary': '#591B1B',
+        'dark-tertiary-container': '#934745',
+        'dark-on-tertiary-container': '#FFCCC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#106C4B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif Caption"', 'sans-serif'],
+        'headline': ['"PT Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-price': ['15px', { lineHeight: '20px', letterSpacing: '-0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif+Caption&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="relative min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface overflow-x-hidden flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <a href="../map-search/MapSearch.html" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">map</span>
+          <span data-design-text-token="label-sm">Map</span>
+        </a>
+        <span class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Lekki Phase 1</span>
+      </div>
+
+      <button type="button" aria-label="Save to favourites" onclick="toggleSave(this)" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+      </button>
+    </header>
+
+    <!-- Main Scrollable Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg space-y-gutter-lg">
+
+      <!-- Property Hero Media (Switchable Photo Gallery) -->
+      <section aria-label="Property photos" class="space-y-gutter-xs">
+        <div class="relative rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-high">
+          <img id="pd-hero-img" src="https://lh3.googleusercontent.com/aida/ALJJyrB8VMlKt8pW907fetrH-RzH79J0pUJWGPyDqyJYRO3PN-PDflBIPFsrOK8SARnsSbuGDDqy7YYxAjh3M3pI5n1fX5rslSWhS4HYdQUxPVAtw2aQl5cUKm0baFTKvmgmnAtY_uI_qnIFQxTD0zHcThroIdQpr1ZXwITu9I9N0Kcw415d5QnhzbRx-T0-tAQqZ44OSryIIkHmS08oMMw9KbGF33XtL1aZPiDPln3-xecPG3Gpr8lopsxO" alt="3-Bedroom Apartment in Lekki Phase 1 — Living Room" class="w-full h-52 object-cover transition-opacity duration-state-change ease-state-change">
+          <div class="absolute top-gutter-md left-gutter-md inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Lawyer Verified</span>
+          </div>
+
+          <!-- Prev / Next Photo Arrows -->
+          <button type="button" onclick="stepGallery(-1)" aria-label="Previous photo" class="absolute left-gutter-sm top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant shadow-sm flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+          </button>
+          <button type="button" onclick="stepGallery(1)" aria-label="Next photo" class="absolute right-gutter-sm top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 text-light-on-surface border border-light-outline-variant shadow-sm flex items-center justify-center hover:bg-light-surface-container-lowest transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <div class="absolute bottom-gutter-md right-gutter-md inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm">
+            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">photo_camera</span>
+            <span id="pd-photo-counter" class="font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">1 / 4</span>
+          </div>
+        </div>
+
+        <!-- Thumbnail Strip -->
+        <div class="grid grid-cols-4 gap-gutter-xs" role="group" aria-label="Select property photo">
+          <button type="button" onclick="setGalleryPhoto(0)" class="pd-thumb rounded-sm overflow-hidden border-2 border-light-primary h-14 bg-light-surface-container-high">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8VMlKt8pW907fetrH-RzH79J0pUJWGPyDqyJYRO3PN-PDflBIPFsrOK8SARnsSbuGDDqy7YYxAjh3M3pI5n1fX5rslSWhS4HYdQUxPVAtw2aQl5cUKm0baFTKvmgmnAtY_uI_qnIFQxTD0zHcThroIdQpr1ZXwITu9I9N0Kcw415d5QnhzbRx-T0-tAQqZ44OSryIIkHmS08oMMw9KbGF33XtL1aZPiDPln3-xecPG3Gpr8lopsxO" alt="Living Room" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="setGalleryPhoto(1)" class="pd-thumb rounded-sm overflow-hidden border border-light-outline-variant h-14 bg-light-surface-container-high opacity-75 hover:opacity-100">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3zTG_swUND4KAtRapFUYMWwG5D1g-HKVMVJAG6kx-DPXYP5l24CNS_2-bIwdH3_bZDDAApsFtrzF8rp5xk59x8FvjoJ3HPJ2ojz--Lkr5yeZ6dbzgY3VzsJHRUF7cOHxqIQk8aRvmXqw-QYGDmk4S_E2OBBd4K3vNO0pRWQ9Q_XYSgR6WJiZAifCES0t9LzvA8ICr7EXWgQUrWCPdbbm0XNO_xjvkSCIZFUQFjd51BDObYN3Kgw" alt="Building Exterior" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="setGalleryPhoto(2)" class="pd-thumb rounded-sm overflow-hidden border border-light-outline-variant h-14 bg-light-surface-container-high opacity-75 hover:opacity-100">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBPOvYXbhyIshINbAoH30jwihPnjKKisJPcIXVqjea41WuDASdBlqN4iCw3Gy6F0qoGkJsHtQmXKPrqgFMzln82oc0QOp5-BdqOiNHr4rlX8CPnzV9EQblp0scvMZhNWsvxmPqMhPGk-tkLs2h5UzYx_FnpS7kcBoorB7ZaXqwBFe2w218g_dTh2TMs_-v3G9TF5TIR09s1d2UtQ_gggaomQ5lihN1hNRZftSN3zLWvgSguamyD" alt="Master Bedroom" class="w-full h-full object-cover">
+          </button>
+          <button type="button" onclick="setGalleryPhoto(3)" class="pd-thumb rounded-sm overflow-hidden border border-light-outline-variant h-14 bg-light-surface-container-high opacity-75 hover:opacity-100">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_TvqikAY3WrblJSLmEqLuRt5RjxQAUztD-2-3obN6HEcB5MDKOkH5CBQi7_54ZecR2UD5GmAlFoL3FyMlVptsipsznAsOYlq7ly-EMKLbkHVBqnuyxNNBJlzSEf-T3HQy8224cSIZK6NFVDz4FovDqk-dQWo7GznGz4n9VOUJeTjgAni6Xdh5INU4QrBHJfPNLxproJv4QbG_iJuSsfd6ckywiQXTEXkTwUvukBpL7XWq19ZbNp54vA" alt="Compound &amp; Parking" class="w-full h-full object-cover">
+          </button>
+        </div>
+      </section>
+
+      <!-- Price, Title & Key Specs -->
+      <section class="space-y-gutter-sm">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <p class="font-mono text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₦ 4.5M / yr</p>
+          <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Managed by My Home</span>
+        </div>
+
+        <h1 class="font-display text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">3-Bedroom Apartment, Lekki Phase 1</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Admiralty Way, Lekki Phase 1, Lagos</p>
+
+        <!-- Key Attributes Grid -->
+        <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-xs">
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md text-center">
+            <p class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">145 sqm</p>
+            <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Area</p>
+          </div>
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md text-center">
+            <p class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">3 Bed</p>
+            <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Bedrooms</p>
+          </div>
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md text-center">
+            <p class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">24/7</p>
+            <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Power &amp; Guard</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full Property Info (Open by default, no Expand button or Mini-Map) -->
+      <section aria-label="Full Property Information" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-sm">
+        <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Full Property Information</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Spacious 3-bedroom all-en-suite apartment with fitted kitchen, guest toilet, and private balcony on Admiralty Way.
+        </p>
+        <div id="full-prop-desc" class="rounded-sm bg-light-surface-container-low p-gutter-sm space-y-gutter-xs font-body text-body-md text-light-on-surface-variant">
+          <p>• <strong class="text-light-on-surface">Rooms &amp; Interior:</strong> 3 en-suite bedrooms, large living/dining area, fitted kitchen with heat extractor, POP ceiling.</p>
+          <p>• <strong class="text-light-on-surface">Power &amp; Water:</strong> Dedicated 24/7 generator, solar/inverter backup, treated borehole water.</p>
+          <p>• <strong class="text-light-on-surface">Compound &amp; Security:</strong> Gated estate with 24/7 uniformed guards, CCTV, paved compound, parking for 2 cars.</p>
+          <p>• <strong class="text-light-on-surface">Nearby:</strong> 4 mins to Admiralty Way, Spar supermarket, pharmacies, and clinics.</p>
+          <p>• <strong class="text-light-on-surface">Lease Terms:</strong> Minimum 1-year lease, service charge included, transparent My Home contract.</p>
+        </div>
+      </section>
+
+      <!-- Step-by-step Legal Verification (Documents locked until requested) -->
+      <!-- COMPONENT: card-elevated -->
+      <section aria-label="Legal verification" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-10 h-10 rounded-full bg-light-surface-variant text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">gavel</span>
+            </div>
+            <div class="min-w-0">
+              <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Legal Verification</h2>
+              <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Report #MH-2026-841</p>
+            </div>
+          </div>
+          <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm shrink-0" data-design-text-token="label-sm">Cleared</span>
+        </header>
+
+        <ul class="space-y-gutter-sm">
+          <li class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-[18px] text-light-primary mt-0.5 shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+            <div>
+              <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Verified by My Home Legal Team</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Official tenancy agreement and physical condition inspection completed.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-[18px] text-light-secondary mt-0.5 shrink-0" aria-hidden="true">lock</span>
+            <div>
+              <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Title Documents (C of O / Deed)</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Protected from copying. Released step-by-step for purchase or verified request.</p>
+            </div>
+          </li>
+        </ul>
+
+        <!-- Step 1: Request Documents / Report -->
+        <button id="request-report-btn" type="button" onclick="openResponsibilityConfirm()" class="w-full inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Request Documents (C of O)</span>
+        </button>
+
+        <p class="font-label text-label-sm text-light-on-surface-variant text-center" data-design-text-token="label-sm">
+          Step 1: Account Verification • Step 2: Released under personal responsibility
+        </p>
+
+        <div id="legal-responsibility-box" hidden class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-gutter-md space-y-gutter-sm">
+          <label class="flex items-start gap-gutter-sm cursor-pointer">
+            <input id="detail-resp-check" type="checkbox" checked class="mt-0.5 rounded-sm border-light-outline-variant text-light-primary focus:ring-0">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+              I confirm personal responsibility (Account #MH-22472) and agree not to share these documents with third parties.
+            </span>
+          </label>
+          <button type="button" onclick="sendWatermarkedReport()" class="w-full py-gutter-xs px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            Send Request to Lawyer
+          </button>
+        </div>
+
+        <div id="legal-note-extra" hidden class="rounded-sm bg-light-primary/10 border border-light-primary/20 p-gutter-md font-body text-body-md text-light-primary">
+          Request received! Your watermarked report (Act #MH-2026-841) will be sent after verifying your interest.
+        </div>
+      </section>
+
+      <!-- My Home Property Management Contact (No direct owner contact) -->
+      <!-- COMPONENT: card-action -->
+      <section aria-label="Contact My Home Management" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">support_agent</span>
+          </div>
+          <div class="min-w-0 flex-1">
+            <h2 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">My Home Management Team</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">We arrange viewing &amp; contract • 10 mins</p>
+          </div>
+        </div>
+
+        <footer class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="bookViewing(this)" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Book Viewing</span>
+          </button>
+
+          <button type="button" onclick="callManager()" aria-label="Call manager" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+          </button>
+        </footer>
+
+        <div id="detail-booking-box" hidden class="rounded-sm bg-light-primary/10 border border-light-primary/20 p-gutter-md font-body text-body-md text-light-primary">
+          Request sent! A My Home manager will contact you within 10 minutes.
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom App Navigation (Shell parity with MapSearch.html) -->
+    <nav aria-label="Main navigation" class="sticky bottom-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm">
+      <ul class="grid grid-cols-4 gap-gutter-xs">
+        <li>
+          <a href="../map-search/MapSearch.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">map</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Map</span>
+          </a>
+        </li>
+        <li>
+          <a href="../saved-alerts/SavedAlerts.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Saved</span>
+          </a>
+        </li>
+        <li>
+          <a href="../legal-service/LegalService.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">gavel</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Legal</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profile/Profile.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script data-stitch-original-script="322975d15c468402===../../images/prop_lekki_apt.jpg|||4747ef5f0fb273e6===../../images/prop_3bed_apt.jpg|||47b662e1736666a0===../../images/prop_2bed_apt.jpg|||aa8719391601b100===../../images/prop_4bed_house.jpg">
+    function toggleSave(btn) {
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const isSaved = btn.dataset.saved === 'true';
+      btn.dataset.saved = isSaved ? 'false' : 'true';
+      icon.style.fontVariationSettings = isSaved ? "'FILL' 0" : "'FILL' 1";
+      btn.classList.toggle('text-light-primary', !isSaved);
+      btn.classList.toggle('text-light-on-surface', isSaved);
+    }
+
+    function openResponsibilityConfirm() {
+      const box = document.getElementById('legal-responsibility-box');
+      box.hidden = !box.hidden;
+    }
+
+    function sendWatermarkedReport() {
+      document.getElementById('legal-responsibility-box').hidden = true;
+      document.getElementById('legal-note-extra').hidden = false;
+      const btn = document.getElementById('request-report-btn');
+      const label = btn.querySelector('span[data-design-text-token]');
+      label.textContent = 'Report Sent (Watermarked)';
+    }
+
+    function bookViewing(btn) {
+      const box = document.getElementById('detail-booking-box');
+      if (box) {
+        box.textContent = 'Viewing request received! A My Home manager will contact you within 10 minutes.';
+        box.hidden = false;
+      }
+      const label = btn.querySelector('span[data-design-text-token]');
+      if (label) label.textContent = 'Viewing Booked';
+    }
+
+    function callManager() {
+      const box = document.getElementById('detail-booking-box');
+      if (box) {
+        box.textContent = 'Connecting to My Home Management (+234 800 237 4539)...';
+        box.hidden = false;
+      }
+    }
+
+    const pdPhotos = [
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrB8VMlKt8pW907fetrH-RzH79J0pUJWGPyDqyJYRO3PN-PDflBIPFsrOK8SARnsSbuGDDqy7YYxAjh3M3pI5n1fX5rslSWhS4HYdQUxPVAtw2aQl5cUKm0baFTKvmgmnAtY_uI_qnIFQxTD0zHcThroIdQpr1ZXwITu9I9N0Kcw415d5QnhzbRx-T0-tAQqZ44OSryIIkHmS08oMMw9KbGF33XtL1aZPiDPln3-xecPG3Gpr8lopsxO', alt: '3-Bedroom Apartment in Lekki Phase 1 — Living Room' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrD3zTG_swUND4KAtRapFUYMWwG5D1g-HKVMVJAG6kx-DPXYP5l24CNS_2-bIwdH3_bZDDAApsFtrzF8rp5xk59x8FvjoJ3HPJ2ojz--Lkr5yeZ6dbzgY3VzsJHRUF7cOHxqIQk8aRvmXqw-QYGDmk4S_E2OBBd4K3vNO0pRWQ9Q_XYSgR6WJiZAifCES0t9LzvA8ICr7EXWgQUrWCPdbbm0XNO_xjvkSCIZFUQFjd51BDObYN3Kgw', alt: '3-Bedroom Apartment in Lekki Phase 1 — Building Exterior' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrBPOvYXbhyIshINbAoH30jwihPnjKKisJPcIXVqjea41WuDASdBlqN4iCw3Gy6F0qoGkJsHtQmXKPrqgFMzln82oc0QOp5-BdqOiNHr4rlX8CPnzV9EQblp0scvMZhNWsvxmPqMhPGk-tkLs2h5UzYx_FnpS7kcBoorB7ZaXqwBFe2w218g_dTh2TMs_-v3G9TF5TIR09s1d2UtQ_gggaomQ5lihN1hNRZftSN3zLWvgSguamyD', alt: '3-Bedroom Apartment in Lekki Phase 1 — Master Bedroom' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrB_TvqikAY3WrblJSLmEqLuRt5RjxQAUztD-2-3obN6HEcB5MDKOkH5CBQi7_54ZecR2UD5GmAlFoL3FyMlVptsipsznAsOYlq7ly-EMKLbkHVBqnuyxNNBJlzSEf-T3HQy8224cSIZK6NFVDz4FovDqk-dQWo7GznGz4n9VOUJeTjgAni6Xdh5INU4QrBHJfPNLxproJv4QbG_iJuSsfd6ckywiQXTEXkTwUvukBpL7XWq19ZbNp54vA', alt: '3-Bedroom Apartment in Lekki Phase 1 — Compound & Parking' }
+    ];
+    let pdPhotoIndex = 0;
+
+    function setGalleryPhoto(idx) {
+      pdPhotoIndex = (idx + pdPhotos.length) % pdPhotos.length;
+      const hero = document.getElementById('pd-hero-img');
+      const counter = document.getElementById('pd-photo-counter');
+      if (hero) {
+        hero.src = pdPhotos[pdPhotoIndex].src;
+        hero.alt = pdPhotos[pdPhotoIndex].alt;
+      }
+      if (counter) {
+        counter.textContent = (pdPhotoIndex + 1) + ' / ' + pdPhotos.length;
+      }
+      document.querySelectorAll('.pd-thumb').forEach((btn, i) => {
+        const active = i === pdPhotoIndex;
+        btn.classList.toggle('border-2', active);
+        btn.classList.toggle('border-light-primary', active);
+        btn.classList.toggle('border', !active);
+        btn.classList.toggle('border-light-outline-variant', !active);
+        btn.classList.toggle('opacity-75', !active);
+      });
+    }
+
+    function stepGallery(delta) {
+      setGalleryPhoto(pdPhotoIndex + delta);
+    }
+  </script>
+
+
+</body></html>

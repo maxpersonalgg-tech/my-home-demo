@@ -1,0 +1,1134 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Home — Services, Tradesmen &amp; Management</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#0F6B4B',
+        'warning': '#D97706',
+        'pin-rent': '#FACC15',
+        'pin-selected': '#DC2626',
+        'pin-ring': '#F87171',
+        'bird-navy': '#0F172A',
+        'bird-slate': '#1E293B',
+        'lion-cream': '#FEF3C7',
+        'light-primary': '#005137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6B4B',
+        'light-on-primary-container': '#97E9C0',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#76302F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#934745',
+        'light-on-tertiary-container': '#FFCCC8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D7DBD6',
+        'light-surface-bright': '#F7FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A72',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#86D7AF',
+        'dark-primary': '#86D7AF',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#0F6B4B',
+        'dark-on-primary-container': '#97E9C0',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB3AF',
+        'dark-on-tertiary': '#591B1B',
+        'dark-tertiary-container': '#934745',
+        'dark-on-tertiary-container': '#FFCCC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#106C4B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif Caption"', 'sans-serif'],
+        'headline': ['"PT Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-price': ['15px', { lineHeight: '20px', letterSpacing: '-0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif+Caption&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="relative min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface overflow-x-hidden flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <a href="../map-search/MapSearch.html" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">map</span>
+          <span data-design-text-token="label-sm">Map</span>
+        </a>
+        <div class="min-w-0">
+          <h1 class="font-display text-headline-md text-light-on-surface truncate" data-design-text-token="headline-md">Services &amp; Artisans</h1>
+          <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Vetted by My Home • fast dispatch</p>
+        </div>
+      </div>
+      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm shrink-0" data-design-text-token="label-sm">
+        24/7
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-md space-y-gutter-md">
+
+      <!-- 3-Tab Switcher: Keeps each view focused & uncluttered -->
+      <div role="tablist" aria-label="Services sections" class="grid grid-cols-3 gap-1 p-1 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+        <button id="tab-btn-services" type="button" role="tab" aria-selected="true" onclick="switchServicesTab(&#39;services&#39;)" class="py-gutter-xs px-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+          Services
+        </button>
+        <button id="tab-btn-masters" type="button" role="tab" aria-selected="false" onclick="switchServicesTab(&#39;masters&#39;)" class="py-gutter-xs px-gutter-sm rounded-full text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change">
+          Masters
+        </button>
+        <button id="tab-btn-feedback" type="button" role="tab" aria-selected="false" onclick="switchServicesTab(&#39;feedback&#39;)" class="py-gutter-xs px-gutter-sm rounded-full text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change">
+          Feedback
+        </button>
+      </div>
+
+      <!-- TAB 1: Services & Artisans -->
+      <div id="tab-view-services" class="space-y-gutter-md">
+
+      <!-- Compact Landlord Management Strip -->
+      <section aria-label="For property owners" class="rounded-md bg-light-primary text-light-on-primary p-gutter-md space-y-gutter-xs shadow-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="min-w-0">
+            <span class="font-label text-label-sm text-light-on-primary/80" data-design-text-token="label-sm">For Landlords</span>
+            <h2 class="font-display text-title-md text-light-on-primary truncate" data-design-text-token="title-md">
+              Rent, renovate &amp; manage
+            </h2>
+          </div>
+          <button id="landlord-cta-btn" type="button" onclick="requestManagement()" class="inline-flex items-center gap-1 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low font-label text-label-sm shrink-0 transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">handshake</span>
+            <span>Hand Over</span>
+          </button>
+        </div>
+
+        <div id="landlord-confirm" hidden class="rounded-sm bg-light-on-primary/15 p-gutter-xs font-body text-body-md text-light-on-primary">
+          Request received! A management officer will contact you within 15 minutes.
+        </div>
+      </section>
+
+      <!-- Service Category Filter Chips -->
+      <section aria-label="Service categories" class="space-y-gutter-sm">
+        <div class="flex flex-wrap items-center gap-gutter-xs">
+          <button type="button" data-filter="all" onclick="filterServices(this, &#39;all&#39;)" class="service-filter px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0 transition-colors duration-state-change ease-state-change">
+            All Services
+          </button>
+          <button type="button" data-filter="repair" onclick="filterServices(this, &#39;repair&#39;)" class="service-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm shrink-0 transition-colors duration-state-change ease-state-change">
+            Repairs
+          </button>
+          <button type="button" data-filter="energy" onclick="filterServices(this, &#39;energy&#39;)" class="service-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm shrink-0 transition-colors duration-state-change ease-state-change">
+            Power &amp; Cooling
+          </button>
+          <button type="button" data-filter="supply" onclick="filterServices(this, &#39;supply&#39;)" class="service-filter px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm shrink-0 transition-colors duration-state-change ease-state-change">
+            Water, Gas &amp; Food
+          </button>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-xs" aria-label="Filter by city and location">
+          <span class="font-label text-label-sm text-light-on-surface-variant shrink-0 pr-1">Location:</span>
+          <button type="button" data-city="all" onclick="filterByCity(this, &#39;all&#39;)" class="city-filter px-gutter-sm py-1 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm shrink-0 transition-colors duration-state-change ease-state-change">
+            All Cities
+          </button>
+          <button type="button" data-city="lagos" onclick="filterByCity(this, &#39;lagos&#39;)" class="city-filter px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm shrink-0 transition-colors duration-state-change ease-state-change">
+            Lagos (Lekki / VI)
+          </button>
+          <button type="button" data-city="abuja" onclick="filterByCity(this, &#39;abuja&#39;)" class="city-filter px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm shrink-0 transition-colors duration-state-change ease-state-change">
+            Abuja (Wuse / Maitama)
+          </button>
+          <button type="button" data-city="ph" onclick="filterByCity(this, &#39;ph&#39;)" class="city-filter px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm shrink-0 transition-colors duration-state-change ease-state-change">
+            Port Harcourt (GRA)
+          </button>
+        </div>
+      </section>
+
+      <!-- Services Grid (Mini-Kabanchik by My Home) -->
+      <section aria-label="List of vetted artisans and services" class="space-y-gutter-md">
+        <!-- 1. Solar Panels -->
+        <article data-cat="energy" class="service-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-11 h-11 rounded-full bg-light-secondary/10 text-light-secondary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">solar_power</span>
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Solar &amp; Inverters</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Installation &amp; service • 45 min arrival</p>
+              <button type="button" onclick="openMasterReviews(&#39;Solar &amp; Inverters&#39;)" class="font-mono text-label-sm text-light-secondary tabular-nums hover:underline text-left" data-design-text-token="label-sm">★ 4.8 (31 reviews) • Read</button>
+            </div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs shrink-0">
+            <button type="button" onclick="bookService(this, &#39;Solar Technician&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-sm">
+              Book
+            </button>
+            <button type="button" onclick="openMasterReviews(&#39;Solar &amp; Inverters&#39;)" class="px-gutter-sm py-1 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+              Reviews
+            </button>
+          </div>
+        </article>
+
+        <!-- 3. AC -->
+        <article data-cat="energy" class="service-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-11 h-11 rounded-full bg-light-primary/10 text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">ac_unit</span>
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">AC Technicians</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Cleaning, gas refill, install • from ₦ 12,000</p>
+              <button type="button" onclick="openMasterReviews(&#39;AC Technicians&#39;)" class="font-mono text-label-sm text-light-secondary tabular-nums hover:underline text-left" data-design-text-token="label-sm">★ 4.8 (58 reviews) • Read</button>
+            </div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs shrink-0">
+            <button type="button" onclick="bookService(this, &#39;AC Technician&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-sm">
+              Book
+            </button>
+            <button type="button" onclick="openMasterReviews(&#39;AC Technicians&#39;)" class="px-gutter-sm py-1 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+              Reviews
+            </button>
+          </div>
+        </article>
+
+        <!-- 4. Plumber -->
+        <article data-cat="repair" class="service-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-11 h-11 rounded-full bg-light-primary/10 text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">plumbing</span>
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Plumber</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Pipes, borehole pumps, heater • 15 min reply</p>
+              <button type="button" onclick="openMasterReviews(&#39;Plumber&#39;)" class="font-mono text-label-sm text-light-secondary tabular-nums hover:underline text-left" data-design-text-token="label-sm">★ 4.9 (64 reviews) • Read</button>
+            </div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs shrink-0">
+            <button type="button" onclick="bookService(this, &#39;Plumber&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-sm">
+              Book
+            </button>
+            <button type="button" onclick="openMasterReviews(&#39;Plumber&#39;)" class="px-gutter-sm py-1 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+              Reviews
+            </button>
+          </div>
+        </article>
+
+        <!-- 5. Electrician -->
+        <article data-cat="repair" class="service-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-11 h-11 rounded-full bg-light-secondary/10 text-light-secondary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bolt</span>
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">24/7 Electrician</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Wiring, changeover, gen • from ₦ 10,000</p>
+              <button type="button" onclick="openMasterReviews(&#39;24/7 Electrician&#39;)" class="font-mono text-label-sm text-light-secondary tabular-nums hover:underline text-left" data-design-text-token="label-sm">★ 4.7 (49 reviews) • Read</button>
+            </div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs shrink-0">
+            <button type="button" onclick="bookService(this, &#39;Electrician&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-sm">
+              Book
+            </button>
+            <button type="button" onclick="openMasterReviews(&#39;24/7 Electrician&#39;)" class="px-gutter-sm py-1 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+              Reviews
+            </button>
+          </div>
+        </article>
+
+        <!-- 6. Furniture & Renovation -->
+        <article data-cat="repair" class="service-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-11 h-11 rounded-full bg-light-primary/10 text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chair</span>
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Carpenters &amp; Renovation</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Furniture, painting, turnkey finishing</p>
+              <button type="button" onclick="openMasterReviews(&#39;Carpenters &amp; Renovation&#39;)" class="font-mono text-label-sm text-light-secondary tabular-nums hover:underline text-left" data-design-text-token="label-sm">★ 4.8 (27 reviews) • Read</button>
+            </div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs shrink-0">
+            <button type="button" onclick="bookService(this, &#39;Carpenter / Renovation Team&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-sm">
+              Book
+            </button>
+            <button type="button" onclick="openMasterReviews(&#39;Carpenters &amp; Renovation&#39;)" class="px-gutter-sm py-1 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+              Reviews
+            </button>
+          </div>
+        </article>
+
+        <!-- 7. Water, Gas & Food -->
+        <article data-cat="supply" class="service-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-11 h-11 rounded-full bg-light-primary/10 text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">local_shipping</span>
+            </div>
+            <div class="min-w-0">
+              <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Water, Cooking Gas &amp; Food</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Clean water, gas refill &amp; grocery delivery</p>
+              <button type="button" onclick="openMasterReviews(&#39;Water, Cooking Gas &amp; Food&#39;)" class="font-mono text-label-sm text-light-secondary tabular-nums hover:underline text-left" data-design-text-token="label-sm">★ 4.9 (83 reviews) • Read</button>
+            </div>
+          </div>
+          <div class="flex flex-col gap-gutter-xs shrink-0">
+            <button type="button" onclick="bookService(this, &#39;Water / Gas / Food Delivery&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-sm">
+              Order
+            </button>
+            <button type="button" onclick="openMasterReviews(&#39;Water, Cooking Gas &amp; Food&#39;)" class="px-gutter-sm py-1 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+              Reviews
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Booking Toast -->
+      <div id="service-toast" hidden class="rounded-md bg-light-surface-container-low border border-light-primary/30 p-gutter-md flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+        <p id="service-toast-text" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md"></p>
+      </div>
+      </div><!-- /#tab-view-services -->
+
+      <!-- TAB 2: Masters & Client Reviews -->
+      <div id="tab-view-masters" hidden class="space-y-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <button type="button" onclick="switchServicesTab(&#39;services&#39;)" class="inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+            <span>Back to Services</span>
+          </button>
+          <span class="font-label text-label-sm text-light-on-surface-variant">Compare &amp; read reviews</span>
+        </div>
+
+      <!-- Master Directory & Readable Reviews (By Trade & Location) -->
+      <section id="master-reviews-panel" aria-label="Master profiles and client reviews" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="space-y-1 min-w-0">
+            <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm" data-design-text-token="label-sm">
+              Compare &amp; Choose Best Master
+            </span>
+            <h2 id="mr-trade-title" class="font-display text-headline-md text-light-on-surface" data-design-text-token="headline-md">Plumber — Masters &amp; Reviews</h2>
+            <p id="mr-trade-subtitle" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Select a master to read verified client reviews in your city.</p>
+          </div>
+        </div>
+
+        <!-- Masters List for Selected Trade & City -->
+        <div id="mr-masters-list" class="space-y-gutter-xs">
+          <div class="rounded-sm bg-light-primary/5 border-2 border-light-primary p-gutter-sm space-y-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface truncate">Chukwuma Okafor</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant">Lekki Phase 1, Lagos • 86 jobs</p>
+              </div>
+              <span class="font-mono text-label-sm text-light-secondary shrink-0 tabular-nums">★ 4.9 (38)</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="selectMasterById(&#39;plumber-chukwuma&#39;)" class="flex-1 py-1 px-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+                Reading Reviews (38)
+              </button>
+              <button type="button" onclick="bookService(this, &#39;Chukwuma Okafor (Plumber)&#39;)" class="py-1 px-gutter-md rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-sm">
+                Book
+              </button>
+            </div>
+          </div>
+
+          <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-gutter-sm space-y-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface truncate">Ibrahim Musa</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant">Wuse II, Abuja • 54 jobs</p>
+              </div>
+              <span class="font-mono text-label-sm text-light-secondary shrink-0 tabular-nums">★ 4.8 (19)</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="selectMasterById(&#39;plumber-ibrahim&#39;)" class="flex-1 py-1 px-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+                Read Reviews (19)
+              </button>
+              <button type="button" onclick="bookService(this, &#39;Ibrahim Musa (Plumber)&#39;)" class="py-1 px-gutter-md rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-sm">
+                Book
+              </button>
+            </div>
+          </div>
+
+          <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-gutter-sm space-y-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <div class="min-w-0">
+                <p class="font-title text-title-md text-light-on-surface truncate">Kelechi Eze</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant">New GRA, Port Harcourt • 31 jobs</p>
+              </div>
+              <span class="font-mono text-label-sm text-light-secondary shrink-0 tabular-nums">★ 4.7 (7)</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="selectMasterById(&#39;plumber-kelechi&#39;)" class="flex-1 py-1 px-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+                Read Reviews (7)
+              </button>
+              <button type="button" onclick="bookService(this, &#39;Kelechi Eze (Plumber)&#39;)" class="py-1 px-gutter-md rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-sm">
+                Book
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Readable Reviews for Selected Master -->
+        <div class="pt-gutter-sm border-t border-light-outline-variant space-y-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <h3 id="mr-selected-reviews-heading" class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Reviews for Chukwuma Okafor</h3>
+            <button id="mr-write-btn" type="button" onclick="openReviewForm(&#39;Plumber&#39;, &#39;review&#39;)" class="font-label text-label-sm text-light-primary hover:underline shrink-0">
+              + Write Review
+            </button>
+          </div>
+          <div id="mr-reviews-feed" class="space-y-gutter-xs">
+            <div class="rounded-sm bg-light-surface-container-low p-gutter-sm space-y-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface">Tunde A. • Lekki Phase 1</span>
+                <span class="font-mono text-label-sm text-light-secondary">★★★★★</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">Arrived in 20 mins and fixed the borehole pump pressure switch cleanly. Transparent price.</p>
+              <p class="font-label text-label-sm text-light-on-surface-variant">Verified job • 3 days ago</p>
+            </div>
+            <div class="rounded-sm bg-light-surface-container-low p-gutter-sm space-y-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface">Ngozi M. • Victoria Island</span>
+                <span class="font-mono text-label-sm text-light-secondary">★★★★★</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">Replaced leaking kitchen mixer and tested water heater. Very neat work, no mess left behind.</p>
+              <p class="font-label text-label-sm text-light-on-surface-variant">Verified job • 1 week ago</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      </div><!-- /#tab-view-masters -->
+
+      <!-- TAB 3: Reviews & Complaints -->
+      <div id="tab-view-feedback" hidden class="space-y-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <button type="button" onclick="switchServicesTab(&#39;services&#39;)" class="inline-flex items-center gap-1 px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+            <span>Back</span>
+          </button>
+          <span class="font-label text-label-sm text-light-on-surface-variant">Quality Control</span>
+        </div>
+
+      <!-- Reviews & Complaints (Per Master + Whole My Home Service) -->
+      <section id="reviews-complaints-section" aria-label="Reviews and complaints" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+        <div class="space-y-gutter-xs">
+          <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary/10 text-light-secondary font-label text-label-sm" data-design-text-token="label-sm">Quality Control</span>
+          <h2 class="font-display text-headline-md text-light-on-surface" data-design-text-token="headline-md">Reviews &amp; Complaints</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Rate any artisan or submit feedback or a complaint about the My Home service.</p>
+        </div>
+
+        <!-- Type Switch: Review vs Complaint -->
+        <div class="grid grid-cols-2 gap-gutter-xs p-1 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+          <button id="fb-type-review" type="button" onclick="setFeedbackType(&#39;review&#39;)" class="py-gutter-xs px-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+            Leave Review
+          </button>
+          <button id="fb-type-complaint" type="button" onclick="setFeedbackType(&#39;complaint&#39;)" class="py-gutter-xs px-gutter-sm rounded-full text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change">
+            File Complaint
+          </button>
+        </div>
+
+        <form id="feedback-form" onsubmit="event.preventDefault(); submitFeedback();" class="space-y-gutter-sm">
+          <div>
+            <label for="fb-target" class="block font-label text-label-sm text-light-on-surface-variant mb-1">Who or what is this about?</label>
+            <select id="fb-target" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface">
+              <option value="My Home — Overall Service">My Home — Overall Service</option>
+              <option value="Legal Desk &amp; Verification">Legal Desk &amp; Verification</option>
+              <option value="Map &amp; Listings Accuracy">Map &amp; Listings Accuracy</option>
+              <option value="Solar &amp; Inverters">Master: Solar &amp; Inverters</option>
+              <option value="AC Technicians">Master: AC Technicians</option>
+              <option value="Plumber">Master: Plumber</option>
+              <option value="24/7 Electrician">Master: 24/7 Electrician</option>
+              <option value="Carpenters &amp; Renovation">Master: Carpenters &amp; Renovation</option>
+              <option value="Water, Cooking Gas &amp; Food">Master: Water, Cooking Gas &amp; Food</option>
+            </select>
+          </div>
+
+          <div id="fb-stars-row" class="space-y-1">
+            <span class="block font-label text-label-sm text-light-on-surface-variant">Rating</span>
+            <div class="flex items-center gap-gutter-xs" role="group" aria-label="Star rating">
+              <button type="button" onclick="setFeedbackRating(1)" class="fb-star w-9 h-9 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg">★</button>
+              <button type="button" onclick="setFeedbackRating(2)" class="fb-star w-9 h-9 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg">★</button>
+              <button type="button" onclick="setFeedbackRating(3)" class="fb-star w-9 h-9 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg">★</button>
+              <button type="button" onclick="setFeedbackRating(4)" class="fb-star w-9 h-9 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg">★</button>
+              <button type="button" onclick="setFeedbackRating(5)" class="fb-star w-9 h-9 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg">★</button>
+            </div>
+          </div>
+
+          <div>
+            <label for="fb-author" class="block font-label text-label-sm text-light-on-surface-variant mb-1">Your name</label>
+            <input id="fb-author" type="text" placeholder="e.g. Tunde A." class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface">
+          </div>
+
+          <div>
+            <label for="fb-message" class="block font-label text-label-sm text-light-on-surface-variant mb-1">Details</label>
+            <textarea id="fb-message" rows="3" placeholder="Share your experience with the artisan or My Home support..." class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface"></textarea>
+          </div>
+
+          <button id="fb-submit-btn" type="button" onclick="submitFeedback()" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:opacity-95 transition-colors duration-state-change ease-state-change font-label text-label-lg">
+            Submit Review
+          </button>
+        </form>
+
+        <div id="fb-confirm" hidden class="rounded-sm bg-light-primary/10 border border-light-primary/20 p-gutter-sm font-body text-body-md text-light-primary"></div>
+
+        <!-- Recent Reviews List -->
+        <div class="pt-gutter-sm border-t border-light-outline-variant space-y-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Recent Feedback</h3>
+          <div id="fb-list" class="space-y-gutter-xs">
+            <div class="rounded-sm bg-light-surface-container-low p-gutter-sm space-y-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface">Plumber • Tunde A.</span>
+                <span class="font-mono text-label-sm text-light-secondary">★★★★★</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">Arrived in 20 mins in Lekki and fixed the borehole pump cleanly.</p>
+            </div>
+            <div class="rounded-sm bg-light-surface-container-low p-gutter-sm space-y-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface">My Home — Overall Service • Amaka O.</span>
+                <span class="font-mono text-label-sm text-light-secondary">★★★★★</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">Verified title before payment gave me full peace of mind.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      </div><!-- /#tab-view-feedback -->
+    </main>
+
+    <!-- Bottom App Navigation (Shell parity) -->
+    <nav aria-label="Main navigation" class="sticky bottom-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm">
+      <ul class="grid grid-cols-4 gap-gutter-xs">
+        <li>
+          <a href="../map-search/MapSearch.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">map</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Map</span>
+          </a>
+        </li>
+        <li>
+          <a href="../saved-alerts/SavedAlerts.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Saved</span>
+          </a>
+        </li>
+        <li>
+          <a href="../legal-service/LegalService.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">gavel</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Legal</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profile/Profile.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script>
+    const masterDirectory = {
+      'Solar & Inverters': [
+        {
+          id: 'solar-segun',
+          name: 'Segun Adeyemi',
+          city: 'lagos',
+          location: 'Ikoyi & Lekki, Lagos',
+          jobs: 74,
+          rating: '4.9',
+          count: 18,
+          reviews: [
+            { author: 'Dapo R.', area: 'Ikoyi', stars: 5, date: '4 days ago', text: 'Installed 5kVA hybrid inverter + 8 panels cleanly in one day. Neat cable trunking.' },
+            { author: 'Zainab L.', area: 'Lekki Phase 1', stars: 5, date: '2 weeks ago', text: 'Diagnosed lithium battery BMS fault in 30 minutes without pushing unnecessary parts.' }
+          ]
+        },
+        {
+          id: 'solar-yusuf',
+          name: 'Yusuf Abdullahi',
+          city: 'abuja',
+          location: 'Gwarinpa & Wuse, Abuja',
+          jobs: 52,
+          rating: '4.8',
+          count: 9,
+          reviews: [
+            { author: 'Grace N.', area: 'Gwarinpa', stars: 5, date: '6 days ago', text: 'Replaced burnt charge controller and balanced our solar array. System runs silently now.' }
+          ]
+        },
+        {
+          id: 'solar-boma',
+          name: 'Boma Peters',
+          city: 'ph',
+          location: 'Peter Odili Rd, PH',
+          jobs: 29,
+          rating: '4.7',
+          count: 4,
+          reviews: [
+            { author: 'victor I.', area: 'Trans Amadi', stars: 5, date: '1 week ago', text: 'Punctual and honest pricing for inverter battery upgrade.' }
+          ]
+        }
+      ],
+      'AC Technicians': [
+        {
+          id: 'ac-emeka',
+          name: 'Emeka Okonkwo',
+          city: 'lagos',
+          location: 'VI & Lekki, Lagos',
+          jobs: 130,
+          rating: '4.9',
+          count: 31,
+          reviews: [
+            { author: 'Kemi S.', area: 'Victoria Island', stars: 5, date: '2 days ago', text: 'Serviced 4 split units and refilled R410A gas. Cooling is ice cold again.' },
+            { author: 'Tobi W.', area: 'Chevron, Lekki', stars: 5, date: '9 days ago', text: 'Used pressure washer bag so the bedroom walls stayed spotless.' }
+          ]
+        },
+        {
+          id: 'ac-bashir',
+          name: 'Bashir Danjuma',
+          city: 'abuja',
+          location: 'Wuse II & Jabi, Abuja',
+          jobs: 88,
+          rating: '4.8',
+          count: 17,
+          reviews: [
+            { author: 'Hauwa K.', area: 'Jabi', stars: 5, date: '4 days ago', text: 'Fixed leaking indoor drain pipe and replaced capacitor in 40 mins.' }
+          ]
+        },
+        {
+          id: 'ac-nsikak',
+          name: 'Nsikak Udoh',
+          city: 'ph',
+          location: 'New GRA, Port Harcourt',
+          jobs: 49,
+          rating: '4.7',
+          count: 10,
+          reviews: [
+            { author: 'Chidi A.', area: 'GRA Phase 2', stars: 5, date: '1 week ago', text: 'Fast installation of 2HP inverter AC with neat copper piping.' }
+          ]
+        }
+      ],
+      'Plumber': [
+        {
+          id: 'plumber-chukwuma',
+          name: 'Chukwuma Okafor',
+          city: 'lagos',
+          location: 'Lekki Phase 1, Lagos',
+          jobs: 86,
+          rating: '4.9',
+          count: 38,
+          reviews: [
+            { author: 'Tunde A.', area: 'Lekki Phase 1', stars: 5, date: '3 days ago', text: 'Arrived in 20 mins and fixed the borehole pump pressure switch cleanly. Transparent price.' },
+            { author: 'Ngozi M.', area: 'Victoria Island', stars: 5, date: '1 week ago', text: 'Replaced leaking kitchen mixer and tested water heater. Very neat work, no mess left behind.' }
+          ]
+        },
+        {
+          id: 'plumber-ibrahim',
+          name: 'Ibrahim Musa',
+          city: 'abuja',
+          location: 'Wuse II, Abuja',
+          jobs: 54,
+          rating: '4.8',
+          count: 19,
+          reviews: [
+            { author: 'Suleiman G.', area: 'Wuse II', stars: 5, date: '5 days ago', text: 'Cleared blocked main drainage line and replaced faulty float valve on overhead tank.' }
+          ]
+        },
+        {
+          id: 'plumber-kelechi',
+          name: 'Kelechi Eze',
+          city: 'ph',
+          location: 'New GRA, Port Harcourt',
+          jobs: 31,
+          rating: '4.7',
+          count: 7,
+          reviews: [
+            { author: 'Precious D.', area: 'New GRA', stars: 5, date: '2 weeks ago', text: 'Fixed bathroom concealed cistern leak without breaking extra tiles.' }
+          ]
+        }
+      ],
+      '24/7 Electrician': [
+        {
+          id: 'elec-femi',
+          name: 'Femi Babatunde',
+          city: 'lagos',
+          location: 'Lekki & Ikoyi, Lagos',
+          jobs: 95,
+          rating: '4.8',
+          count: 27,
+          reviews: [
+            { author: 'Yinka O.', area: 'Lekki Phase 1', stars: 5, date: '1 day ago', text: 'Came at 10 PM when our changeover box tripped. Replaced burnt breaker safely.' }
+          ]
+        },
+        {
+          id: 'elec-kabiru',
+          name: 'Kabiru Lawal',
+          city: 'abuja',
+          location: 'Maitama, Abuja',
+          jobs: 61,
+          rating: '4.7',
+          count: 14,
+          reviews: [
+            { author: 'Nneka C.', area: 'Maitama', stars: 5, date: '1 week ago', text: 'Balanced phases across our 3-floor duplex and labeled the DB panel.' }
+          ]
+        },
+        {
+          id: 'elec-godwin',
+          name: 'Godwin Amadi',
+          city: 'ph',
+          location: 'GRA, Port Harcourt',
+          jobs: 38,
+          rating: '4.6',
+          count: 8,
+          reviews: [
+            { author: 'Victor E.', area: 'GRA Phase 3', stars: 5, date: '2 weeks ago', text: 'Installed automatic changeover switch for generator and inverter.' }
+          ]
+        }
+      ],
+      'Carpenters & Renovation': [
+        {
+          id: 'carp-sunday',
+          name: 'Sunday Adebayo',
+          city: 'lagos',
+          location: 'Lekki & Ajah, Lagos',
+          jobs: 44,
+          rating: '4.8',
+          count: 16,
+          reviews: [
+            { author: 'Bola T.', area: 'Lekki Phase 1', stars: 5, date: '4 days ago', text: 'Custom wardrobe hinges and kitchen cabinet doors aligned perfectly.' }
+          ]
+        },
+        {
+          id: 'carp-danladi',
+          name: 'Danladi Haruna',
+          city: 'abuja',
+          location: 'Garki & Wuse, Abuja',
+          jobs: 33,
+          rating: '4.8',
+          count: 7,
+          reviews: [
+            { author: 'Patience M.', area: 'Garki', stars: 5, date: '10 days ago', text: 'Repainted 3-bedroom apartment with Dulux Silk, clean edges and zero drips.' }
+          ]
+        },
+        {
+          id: 'carp-osaro',
+          name: 'Osaro Igbinovia',
+          city: 'ph',
+          location: 'Rumuokoro & GRA, PH',
+          jobs: 22,
+          rating: '4.7',
+          count: 4,
+          reviews: [
+            { author: 'Kelvin N.', area: 'New GRA', stars: 5, date: '3 weeks ago', text: 'Built solid mahogany TV console and repaired security door lock.' }
+          ]
+        }
+      ],
+      'Water, Cooking Gas & Food': [
+        {
+          id: 'supply-aquapure',
+          name: 'AquaPure & Gas Hub',
+          city: 'lagos',
+          location: 'Lekki & VI, Lagos',
+          jobs: 210,
+          rating: '4.9',
+          count: 48,
+          reviews: [
+            { author: 'Tosin F.', area: 'Lekki Phase 1', stars: 5, date: 'Today', text: '12.5kg cooking gas swap + 4 dispenser water bottles delivered in 25 mins.' }
+          ]
+        },
+        {
+          id: 'supply-abuja',
+          name: 'Capital Fresh & Gas',
+          city: 'abuja',
+          location: 'Wuse & Maitama, Abuja',
+          jobs: 118,
+          rating: '4.9',
+          count: 23,
+          reviews: [
+            { author: 'Halima S.', area: 'Wuse II', stars: 5, date: '3 days ago', text: 'Accurate digital scale check on gas cylinder before payment.' }
+          ]
+        },
+        {
+          id: 'supply-ph',
+          name: 'Garden City Essentials',
+          city: 'ph',
+          location: 'GRA, Port Harcourt',
+          jobs: 76,
+          rating: '4.8',
+          count: 12,
+          reviews: [
+            { author: 'ebube J.', area: 'GRA Phase 2', stars: 5, date: '6 days ago', text: 'Clean water tanker refill on schedule with zero spill.' }
+          ]
+        }
+      ]
+    };
+
+    let currentTrade = 'Plumber';
+    let currentCityFilter = 'all';
+    let currentMasterId = 'plumber-chukwuma';
+
+    function renderMasterDirectory() {
+      const allMasters = masterDirectory[currentTrade] || [];
+      const filtered = currentCityFilter === 'all'
+        ? allMasters
+        : allMasters.filter(m => m.city === currentCityFilter);
+      const masters = filtered.length ? filtered : allMasters;
+      if (!masters.some(m => m.id === currentMasterId) && masters.length) {
+        currentMasterId = masters[0].id;
+      }
+
+      const titleEl = document.getElementById('mr-trade-title');
+      if (titleEl) titleEl.textContent = currentTrade + ' — Masters & Reviews';
+
+      const listEl = document.getElementById('mr-masters-list');
+      if (listEl) {
+        listEl.innerHTML = masters.map(m => {
+          const isSelected = m.id === currentMasterId;
+          const cardCls = isSelected
+            ? 'rounded-sm bg-light-primary/5 border-2 border-light-primary p-gutter-sm space-y-gutter-xs'
+            : 'rounded-sm bg-light-surface-container-low border border-light-outline-variant p-gutter-sm space-y-gutter-xs';
+          const btnCls = isSelected
+            ? 'flex-1 py-1 px-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm'
+            : 'flex-1 py-1 px-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm';
+          const btnLabel = isSelected ? 'Reading Reviews (' + m.count + ')' : 'Read Reviews (' + m.count + ')';
+          return `
+            <div class="${cardCls}">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <div class="min-w-0">
+                  <p class="font-title text-title-md text-light-on-surface truncate">${m.name}</p>
+                  <p class="font-label text-label-sm text-light-on-surface-variant">${m.location} • ${m.jobs} jobs</p>
+                </div>
+                <span class="font-mono text-label-sm text-light-secondary shrink-0 tabular-nums">★ ${m.rating} (${m.count})</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs">
+                <button type="button" onclick="selectMasterById('${m.id}')" class="${btnCls}">${btnLabel}</button>
+                <button type="button" onclick="bookService(this, '${m.name} (${currentTrade})')" class="py-1 px-gutter-md rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-sm">Book</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      const activeMaster = masters.find(m => m.id === currentMasterId) || masters[0];
+      const headingEl = document.getElementById('mr-selected-reviews-heading');
+      const feedEl = document.getElementById('mr-reviews-feed');
+      const writeBtn = document.getElementById('mr-write-btn');
+
+      if (activeMaster) {
+        if (headingEl) headingEl.textContent = 'Reviews for ' + activeMaster.name;
+        if (writeBtn) writeBtn.setAttribute('onclick', "openReviewForm('" + currentTrade + "', 'review')");
+        if (feedEl) {
+          feedEl.innerHTML = activeMaster.reviews.map(r => `
+            <div class="rounded-sm bg-light-surface-container-low p-gutter-sm space-y-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface">${r.author} • ${r.area}</span>
+                <span class="font-mono text-label-sm text-light-secondary">${'★'.repeat(r.stars)}</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">${r.text}</p>
+              <p class="font-label text-label-sm text-light-on-surface-variant">Verified job • ${r.date}</p>
+            </div>
+          `).join('');
+        }
+      }
+    }
+
+    function switchServicesTab(tab) {
+      const views = {
+        services: document.getElementById('tab-view-services'),
+        masters: document.getElementById('tab-view-masters'),
+        feedback: document.getElementById('tab-view-feedback')
+      };
+      const btns = {
+        services: document.getElementById('tab-btn-services'),
+        masters: document.getElementById('tab-btn-masters'),
+        feedback: document.getElementById('tab-btn-feedback')
+      };
+      Object.keys(views).forEach(k => {
+        if (views[k]) views[k].hidden = k !== tab;
+        if (btns[k]) {
+          const active = k === tab;
+          btns[k].setAttribute('aria-selected', active ? 'true' : 'false');
+          btns[k].classList.toggle('bg-light-primary', active);
+          btns[k].classList.toggle('text-light-on-primary', active);
+          btns[k].classList.toggle('text-light-on-surface-variant', !active);
+        }
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openMasterReviews(tradeName) {
+      currentTrade = tradeName;
+      const allMasters = masterDirectory[currentTrade] || [];
+      const filtered = currentCityFilter === 'all' ? allMasters : allMasters.filter(m => m.city === currentCityFilter);
+      const masters = filtered.length ? filtered : allMasters;
+      if (masters.length) currentMasterId = masters[0].id;
+      renderMasterDirectory();
+      switchServicesTab('masters');
+    }
+
+    function selectMasterById(masterId) {
+      currentMasterId = masterId;
+      renderMasterDirectory();
+    }
+
+    function filterByCity(btn, city) {
+      currentCityFilter = city;
+      document.querySelectorAll('.city-filter').forEach(el => {
+        const active = el === btn;
+        el.classList.toggle('bg-light-secondary', active);
+        el.classList.toggle('text-light-on-secondary', active);
+        el.classList.toggle('bg-light-surface-container-lowest', !active);
+        el.classList.toggle('text-light-on-surface', !active);
+        el.classList.toggle('border', !active);
+        el.classList.toggle('border-light-outline-variant', !active);
+      });
+      renderMasterDirectory();
+    }
+
+    function requestManagement() {
+      document.getElementById('landlord-confirm').hidden = false;
+    }
+
+    function filterServices(btn, cat) {
+      document.querySelectorAll('.service-filter').forEach(el => {
+        const active = el === btn;
+        el.classList.toggle('bg-light-primary', active);
+        el.classList.toggle('text-light-on-primary', active);
+        el.classList.toggle('bg-light-surface-container-lowest', !active);
+        el.classList.toggle('text-light-on-surface', !active);
+        el.classList.toggle('border', !active);
+        el.classList.toggle('border-light-outline-variant', !active);
+      });
+
+      document.querySelectorAll('.service-card').forEach(card => {
+        card.hidden = cat !== 'all' && card.dataset.cat !== cat;
+      });
+    }
+
+    function bookService(btn, name) {
+      const toast = document.getElementById('service-toast');
+      const text = document.getElementById('service-toast-text');
+      toast.hidden = false;
+      text.textContent = name + ': request sent! A vetted artisan is confirming dispatch.';
+      btn.textContent = 'Sent';
+      btn.classList.remove('bg-light-surface-container-low', 'text-light-primary');
+      btn.classList.add('bg-light-primary', 'text-light-on-primary');
+    }
+
+    let currentFbType = 'review';
+    let currentFbRating = 5;
+
+    function setFeedbackType(type) {
+      currentFbType = type;
+      const revBtn = document.getElementById('fb-type-review');
+      const cmpBtn = document.getElementById('fb-type-complaint');
+      const submitBtn = document.getElementById('fb-submit-btn');
+      const starsRow = document.getElementById('fb-stars-row');
+      const isCmp = type === 'complaint';
+      if (starsRow) starsRow.hidden = isCmp;
+      if (revBtn) {
+        revBtn.classList.toggle('bg-light-primary', !isCmp);
+        revBtn.classList.toggle('text-light-on-primary', !isCmp);
+        revBtn.classList.toggle('text-light-on-surface-variant', isCmp);
+      }
+      if (cmpBtn) {
+        cmpBtn.classList.toggle('bg-light-error', isCmp);
+        cmpBtn.classList.toggle('text-light-on-primary', isCmp);
+        cmpBtn.classList.toggle('text-light-on-surface-variant', !isCmp);
+      }
+      if (submitBtn) {
+        submitBtn.textContent = isCmp ? 'Submit Complaint' : 'Submit Review';
+        submitBtn.classList.toggle('bg-light-error', isCmp);
+        submitBtn.classList.toggle('bg-light-primary', !isCmp);
+      }
+    }
+
+    function setFeedbackRating(stars) {
+      currentFbRating = stars;
+      document.querySelectorAll('.fb-star').forEach((btn, idx) => {
+        const active = idx < stars;
+        btn.classList.toggle('bg-light-secondary', active);
+        btn.classList.toggle('text-light-on-secondary', active);
+        btn.classList.toggle('bg-light-surface-container-low', !active);
+        btn.classList.toggle('text-light-on-surface-variant', !active);
+      });
+    }
+
+    function openReviewForm(targetName, type) {
+      const sel = document.getElementById('fb-target');
+      if (sel) sel.value = targetName;
+      setFeedbackType(type || 'review');
+      switchServicesTab('feedback');
+    }
+
+    function submitFeedback() {
+      const target = document.getElementById('fb-target').value;
+      const author = (document.getElementById('fb-author').value || '').trim() || 'Verified User';
+      const msgEl = document.getElementById('fb-message');
+      const msg = (msgEl.value || '').trim();
+      const confirmBox = document.getElementById('fb-confirm');
+      if (!msg) {
+        msgEl.classList.add('border-light-error');
+        msgEl.focus();
+        confirmBox.hidden = false;
+        confirmBox.className = 'rounded-sm bg-light-error/10 border border-light-error/30 p-gutter-sm font-body text-body-md text-light-error';
+        confirmBox.textContent = 'Please write a short message in Details before submitting.';
+        return;
+      }
+      msgEl.classList.remove('border-light-error');
+
+      const ticketId = 'MH-FB-' + Math.floor(100 + Math.random() * 900);
+      confirmBox.hidden = false;
+      confirmBox.className = currentFbType === 'complaint'
+        ? 'rounded-sm bg-light-error/10 border border-light-error/30 p-gutter-sm font-body text-body-md text-light-error'
+        : 'rounded-sm bg-light-primary/10 border border-light-primary/20 p-gutter-sm font-body text-body-md text-light-primary';
+      confirmBox.textContent = currentFbType === 'complaint'
+        ? 'Complaint #' + ticketId + ' logged for ' + target + '. Our quality team will respond within 2 hours.'
+        : 'Thank you! Your ' + currentFbRating + '-star review for ' + target + ' has been published.';
+
+      if (currentFbType === 'review' && masterDirectory[target]) {
+        const mList = masterDirectory[target];
+        const m = mList.find(item => item.id === currentMasterId) || mList[0];
+        if (m) {
+          m.reviews.unshift({
+            author: author,
+            area: m.location.split(',')[0],
+            stars: currentFbRating,
+            date: 'Just now',
+            text: msg
+          });
+          m.count += 1;
+          if (currentTrade === target) renderMasterDirectory();
+        }
+      }
+
+      const list = document.getElementById('fb-list');
+      if (list) {
+        const card = document.createElement('div');
+        card.className = 'rounded-sm bg-light-surface-container-low p-gutter-sm space-y-1 border border-light-outline-variant';
+        const badge = currentFbType === 'complaint' ? 'Complaint #' + ticketId : '★'.repeat(currentFbRating);
+        card.innerHTML =
+          '<div class="flex items-center justify-between gap-gutter-xs">' +
+            '<span class="font-label text-label-sm text-light-on-surface"></span>' +
+            '<span class="font-mono text-label-sm ' + (currentFbType === 'complaint' ? 'text-light-error' : 'text-light-secondary') + '"></span>' +
+          '</div>' +
+          '<p class="font-body text-body-md text-light-on-surface-variant"></p>';
+        card.querySelectorAll('span')[0].textContent = target + ' • ' + author;
+        card.querySelectorAll('span')[1].textContent = badge;
+        card.querySelector('p').textContent = msg;
+        list.prepend(card);
+      }
+
+      document.getElementById('fb-message').value = '';
+    }
+  </script>
+
+
+</body></html>

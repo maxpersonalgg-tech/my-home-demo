@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Consolas', 'Courier New', monospace;
+      background: #1E1E1E;
+      color: #D4D4D4;
+      width: 760px;
+      padding: 12px 16px;
+      border-radius: 10px;
+    }
+    .header {
+      font-family: system-ui, sans-serif;
+      font-size: 13.5px;
+      color: #9CDCFE;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+      padding-bottom: 6px;
+    }
+    .badge {
+      background: #0F6B4B;
+      color: #FFFFFF;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .label {
+      font-family: system-ui, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      margin: 8px 0 4px;
+      color: #9CA3AF;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .label.after { color: #4ADE80; }
+    .box {
+      background: #141414;
+      border: 1px solid #2D2D30;
+      border-radius: 8px;
+      padding: 4px 0;
+    }
+    .line {
+      display: flex;
+      align-items: center;
+      font-size: 12px;
+      line-height: 19px;
+      padding: 0 10px;
+      white-space: pre;
+    }
+    .num {
+      color: #6E7681;
+      width: 38px;
+      user-select: none;
+      flex-shrink: 0;
+    }
+    .added {
+      background: rgba(15, 107, 75, 0.42);
+      border-left: 3px solid #22C55E;
+    }
+    .tag { color: #569CD6; }
+    .fn { color: #DCDCAA; }
+    .str { color: #CE9178; }
+    .kw { color: #569CD6; }
+    .vr { color: #9CDCFE; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span>map_search &gt; code.html — Вставьте эти 4 строки на строку 3023</span>
+    <span class="badge">Ctrl + S после вставки</span>
+  </div>
+
+  <div class="label">Было у вас сейчас:</div>
+  <div class="box">
+    <div class="line"><span class="num">3022</span><span>  <span class="fn">applyPinFilters</span>();</span></div>
+    <div class="line"><span class="num">3023</span><span></span></div>
+    <div class="line"><span class="num">3024</span><span>  <span class="tag">&lt;/script&gt;</span></span></div>
+    <div class="line"><span class="num">3027</span><span><span class="tag">&lt;/body&gt;&lt;/html&gt;</span></span></div>
+  </div>
+
+  <div class="label after">Должно стать:</div>
+  <div class="box">
+    <div class="line"><span class="num">3022</span><span>  <span class="fn">applyPinFilters</span>();</span></div>
+    <div class="line added"><span class="num">3023</span><span>  <span class="kw">const</span> <span class="vr">realMap</span> = L.<span class="fn">map</span>(<span class="str">'leaflet-map'</span>, { zoomControl: <span class="kw">false</span> }).<span class="fn">setView</span>([6.4474, 3.4723], 13);</span></div>
+    <div class="line added"><span class="num">3024</span><span>  L.<span class="fn">tileLayer</span>(<span class="str">'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png'</span>, {</span></div>
+    <div class="line added"><span class="num">3025</span><span>    attribution: <span class="str">'&amp;copy; OpenStreetMap'</span></span></div>
+    <div class="line added"><span class="num">3026</span><span>  }).<span class="fn">addTo</span>(<span class="vr">realMap</span>);</span></div>
+    <div class="line"><span class="num">3027</span><span>  <span class="tag">&lt;/script&gt;</span></span></div>
+    <div class="line"><span class="num">3030</span><span><span class="tag">&lt;/body&gt;&lt;/html&gt;</span></span></div>
+  </div>
+</body>
+</html>

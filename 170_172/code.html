@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Consolas', 'Courier New', monospace;
+      background: #1E1E1E;
+      color: #D4D4D4;
+      width: 760px;
+      padding: 12px 16px;
+      border-radius: 10px;
+    }
+    .header {
+      font-family: system-ui, sans-serif;
+      font-size: 13.5px;
+      color: #9CDCFE;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+      padding-bottom: 6px;
+    }
+    .badge {
+      background: #0F6B4B;
+      color: #FFFFFF;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .label {
+      font-family: system-ui, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      margin: 8px 0 4px;
+      color: #F87171;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .label.after { color: #4ADE80; }
+    .box {
+      background: #141414;
+      border: 1px solid #2D2D30;
+      border-radius: 8px;
+      padding: 4px 0;
+    }
+    .line {
+      display: flex;
+      align-items: center;
+      font-size: 12px;
+      line-height: 20px;
+      padding: 0 10px;
+      white-space: pre;
+    }
+    .num {
+      color: #6E7681;
+      width: 34px;
+      user-select: none;
+      flex-shrink: 0;
+    }
+    .added {
+      background: rgba(15, 107, 75, 0.42);
+      border-left: 3px solid #22C55E;
+    }
+    .edited {
+      background: rgba(217, 119, 6, 0.22);
+      border-left: 3px solid #FBBF24;
+    }
+    .tag { color: #569CD6; }
+    .attr { color: #9CDCFE; }
+    .val { color: #CE9178; }
+    .cmt { color: #6A9955; }
+    .hl-add {
+      background: #0F6B4B;
+      color: #FFFFFF;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span>map_search &gt; code.html — Проверьте строки 170–172 (в них причина ошибки)</span>
+    <span class="badge">Ctrl + S после правки</span>
+  </div>
+
+  <div class="label">Сейчас браузер не видит эти 2 правки:</div>
+  <div class="box">
+    <div class="line"><span class="num">170</span><span>  <span class="cmt">&lt;!-- Zoomable &amp; Pannable Map Layer --&gt;</span></span></div>
+    <div class="line"><span class="num">171</span><span>  <span class="tag">&lt;div</span> <span class="attr">id=</span><span class="val">"map-pan-layer"</span> <span class="attr">class=</span><span class="val">"absolute inset-0 w-full h-full ..."</span><span class="tag">&gt;</span></span></div>
+  </div>
+
+  <div class="label after">Должно быть вот так (чтобы карта заработала):</div>
+  <div class="box">
+    <div class="line"><span class="num">170</span><span>  <span class="cmt">&lt;!-- Zoomable &amp; Pannable Map Layer --&gt;</span></span></div>
+    <div class="line added"><span class="num">171</span><span>  <span class="tag">&lt;div</span> <span class="attr">id=</span><span class="val">"leaflet-map"</span> <span class="attr">class=</span><span class="val">"absolute inset-0 z-0"</span><span class="tag">&gt;&lt;/div&gt;</span></span></div>
+    <div class="line edited"><span class="num">172</span><span>  <span class="tag">&lt;div</span> <span class="attr">id=</span><span class="val">"map-pan-layer"</span> <span class="hl-add">hidden</span> <span class="attr">class=</span><span class="val">"absolute inset-0 w-full h-full ..."</span><span class="tag">&gt;</span></span></div>
+  </div>
+</body>
+</html>

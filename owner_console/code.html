@@ -1,0 +1,1053 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Home — Owner Console</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#0F6B4B',
+        'warning': '#D97706',
+        'pin-rent': '#FACC15',
+        'pin-selected': '#DC2626',
+        'pin-ring': '#F87171',
+        'bird-navy': '#0F172A',
+        'bird-slate': '#1E293B',
+        'lion-cream': '#FEF3C7',
+        'light-primary': '#005137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6B4B',
+        'light-on-primary-container': '#97E9C0',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#76302F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#934745',
+        'light-on-tertiary-container': '#FFCCC8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D7DBD6',
+        'light-surface-bright': '#F7FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A72',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#86D7AF',
+        'dark-primary': '#86D7AF',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#0F6B4B',
+        'dark-on-primary-container': '#97E9C0',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB3AF',
+        'dark-on-tertiary': '#591B1B',
+        'dark-tertiary-container': '#934745',
+        'dark-on-tertiary-container': '#FFCCC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#106C4B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif Caption"', 'sans-serif'],
+        'headline': ['"PT Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-price': ['15px', { lineHeight: '20px', letterSpacing: '-0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif+Caption&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .maplibregl-ctrl-bottom-left,
+    .maplibregl-ctrl-bottom-right,
+    .maplibregl-ctrl-top-left,
+    .maplibregl-ctrl-top-right { display: none !important; }
+    #admin-verify-map .maplibregl-canvas {
+      filter: invert(92%) hue-rotate(180deg) brightness(88%) contrast(102%) saturate(85%);
+    }
+    @keyframes beamPulse {
+      0%, 100% { opacity: 0.9; transform: translateX(-50%) scaleY(1); }
+      50% { opacity: 1; transform: translateX(-50%) scaleY(1.06); }
+    }
+    .bird-beam {
+      position: absolute;
+      bottom: 50%;
+      left: 50%;
+      width: 6px;
+      height: 76px;
+      transform: translateX(-50%);
+      background: linear-gradient(to top, rgba(16, 185, 129, 0.98) 0%, rgba(52, 211, 153, 0.65) 45%, rgba(255, 255, 255, 0) 100%);
+      box-shadow: 0 0 12px rgba(16, 185, 129, 0.75);
+      pointer-events: none;
+      animation: beamPulse 1.8s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="relative min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface overflow-x-hidden flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <a href="../map-search/MapSearch.html" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0 cursor-pointer">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">map</span>
+          <span data-design-text-token="label-sm">Map</span>
+        </a>
+        <h1 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Owner Console</h1>
+      </div>
+      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 font-label text-label-sm text-light-primary shrink-0" data-design-text-token="label-sm">
+        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">admin_panel_settings</span>
+        <span>Admin</span>
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg space-y-gutter-lg">
+
+      <!-- Segmented Mode Switcher -->
+      <div role="tablist" aria-label="Owner console sections" class="grid grid-cols-3 gap-gutter-xs p-gutter-xs rounded-md bg-light-surface-container border border-light-outline-variant">
+        <button id="tab-btn-stats" type="button" role="tab" aria-selected="true" onclick="switchAdminTab(&#39;stats&#39;)" class="admin-tab flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">bar_chart</span>
+          <span data-design-text-token="label-sm">Stats</span>
+        </button>
+        <button id="tab-btn-add" type="button" role="tab" aria-selected="false" onclick="switchAdminTab(&#39;add&#39;)" class="admin-tab flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-xs rounded-sm text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_photo_alternate</span>
+          <span data-design-text-token="label-sm">Add Info</span>
+        </button>
+        <button id="tab-btn-requests" type="button" role="tab" aria-selected="false" onclick="switchAdminTab(&#39;requests&#39;)" class="admin-tab flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-xs rounded-sm text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">inbox</span>
+          <span data-design-text-token="label-sm">Requests</span>
+          <span id="req-count-badge" class="inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-light-secondary text-light-on-secondary font-mono text-[11px] tabular-nums">3</span>
+        </button>
+      </div>
+
+      <!-- TAB 1: STATISTICS -->
+      <section id="panel-stats" class="space-y-gutter-lg">
+        <!-- Glanceable KPI Grid -->
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md space-y-gutter-xs">
+            <div class="flex items-center justify-between text-light-on-surface-variant">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Live on Map</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">apartment</span>
+            </div>
+            <p id="stat-live-count" class="font-mono text-headline-md text-light-on-surface tabular-nums">124</p>
+            <p class="font-body text-label-sm text-success" data-design-text-token="label-sm">+9 this week</p>
+          </div>
+
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md space-y-gutter-xs">
+            <div class="flex items-center justify-between text-light-on-surface-variant">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Open Requests</span>
+              <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">pending_actions</span>
+            </div>
+            <p id="stat-pending-count" class="font-mono text-headline-md text-light-on-surface tabular-nums">3</p>
+            <p class="font-body text-label-sm text-light-secondary" data-design-text-token="label-sm">Needs review</p>
+          </div>
+
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md space-y-gutter-xs">
+            <div class="flex items-center justify-between text-light-on-surface-variant">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Map Views (30d)</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">visibility</span>
+            </div>
+            <p class="font-mono text-headline-md text-light-on-surface tabular-nums">14,820</p>
+            <p class="font-body text-label-sm text-success" data-design-text-token="label-sm">+24% vs last mo</p>
+          </div>
+
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md space-y-gutter-xs">
+            <div class="flex items-center justify-between text-light-on-surface-variant">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Viewing Leads</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">event_available</span>
+            </div>
+            <p class="font-mono text-headline-md text-light-on-surface tabular-nums">42</p>
+            <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">18 Rent • 24 Buy</p>
+          </div>
+        </div>
+
+        <!-- City Breakdown -->
+        <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Activity by City</h2>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Last 30 days</span>
+          </div>
+
+          <div class="space-y-gutter-md">
+            <div class="space-y-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Lagos (Lekki / VI / Ikoyi)</span>
+                <span class="font-mono text-label-sm text-light-on-surface tabular-nums">8,940 views</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full w-4/5 rounded-full bg-light-primary"></div>
+              </div>
+            </div>
+
+            <div class="space-y-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Abuja (Maitama / Wuse II)</span>
+                <span class="font-mono text-label-sm text-light-on-surface tabular-nums">4,120 views</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full w-1/2 rounded-full bg-light-primary-container"></div>
+              </div>
+            </div>
+
+            <div class="space-y-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Port Harcourt (GRA)</span>
+                <span class="font-mono text-label-sm text-light-on-surface tabular-nums">1,760 views</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+                <div class="h-full w-1/4 rounded-full bg-light-secondary"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="switchAdminTab(&#39;add&#39;)" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-md px-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-sm">Add Property</span>
+          </button>
+          <button type="button" onclick="switchAdminTab(&#39;requests&#39;)" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-md px-gutter-sm rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mark_email_unread</span>
+            <span data-design-text-token="label-sm">Review Requests</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- TAB 2: ADD INFORMATION & PHOTOS -->
+      <section id="panel-add" hidden class="space-y-gutter-lg">
+        <!-- Deal Type -->
+        <div class="space-y-gutter-sm">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Listing Category</h2>
+          <div role="radiogroup" aria-label="Listing category" class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" onclick="selectAdminDeal(this)" class="admin-deal-btn py-gutter-sm px-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-sm text-center transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Rent</span>
+            </button>
+            <button type="button" onclick="selectAdminDeal(this)" class="admin-deal-btn py-gutter-sm px-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm text-center transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Buy</span>
+            </button>
+            <button type="button" onclick="selectAdminDeal(this)" class="admin-deal-btn py-gutter-sm px-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm text-center transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Land</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Property Info Form -->
+        <div class="space-y-gutter-md">
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div>
+              <label for="admin-city" class="block font-label text-label-sm text-light-on-surface mb-gutter-xs" data-design-text-token="label-sm">City</label>
+              <select id="admin-city" class="w-full px-gutter-sm py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="Lagos">Lagos</option>
+                <option value="Abuja">Abuja</option>
+                <option value="Port Harcourt">Port Harcourt</option>
+              </select>
+            </div>
+            <div>
+              <label for="admin-beds" class="block font-label text-label-sm text-light-on-surface mb-gutter-xs" data-design-text-token="label-sm">Bedrooms</label>
+              <select id="admin-beds" class="w-full px-gutter-sm py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="1 Bed">1 Bed</option>
+                <option value="2 Beds">2 Beds</option>
+                <option value="3 Beds" selected>3 Beds</option>
+                <option value="4+ Beds">4+ Beds</option>
+                <option value="Plot">Land Plot</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="admin-title" class="block font-label text-label-sm text-light-on-surface mb-gutter-xs" data-design-text-token="label-sm">District &amp; Street Address</label>
+            <input id="admin-title" type="text" placeholder="e.g., Adeola Odeku St, Victoria Island" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <p id="admin-geocode-hint" class="font-body text-label-sm text-light-on-surface-variant mt-1">Pin locks automatically at the exact street coordinates on the main map.</p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div>
+              <label for="admin-price" class="block font-label text-label-sm text-light-on-surface mb-gutter-xs" data-design-text-token="label-sm">Price (₦)</label>
+              <input id="admin-price" type="text" inputmode="numeric" value="4,500,000" placeholder="Enter price" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-body-md text-light-on-surface tabular-nums placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <div>
+              <label for="admin-sqm" class="block font-label text-label-sm text-light-on-surface mb-gutter-xs" data-design-text-token="label-sm">Area (sqm)</label>
+              <input id="admin-sqm" type="text" inputmode="numeric" value="145" placeholder="Enter sqm" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-mono text-body-md text-light-on-surface tabular-nums placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </div>
+
+          <div>
+            <label for="admin-desc" class="block font-label text-label-sm text-light-on-surface mb-gutter-xs" data-design-text-token="label-sm">Property Details &amp; Verification Notes</label>
+            <textarea id="admin-desc" rows="3" placeholder="24/7 power, C of O verified, gated estate, service charge details..." class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+          </div>
+        </div>
+
+        <!-- Photo Uploader -->
+        <div class="space-y-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Property Photos</h2>
+            <span id="photo-count-label" class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">0 selected</span>
+          </div>
+
+          <input id="photo-file-input" type="file" accept="image/*" multiple class="hidden" onchange="handlePhotoUpload(this)">
+
+          <div id="photo-grid" class="grid grid-cols-3 gap-gutter-sm">
+            <button id="add-photo-btn" type="button" onclick="triggerPhotoUpload()" class="rounded-md border border-dashed border-light-outline bg-light-surface-container-low aspect-square flex flex-col items-center justify-center gap-gutter-xs text-light-primary hover:bg-light-surface-container transition-colors duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">add_a_photo</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">Add Photo</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Publish CTA -->
+        <div class="space-y-gutter-sm">
+          <div id="publish-toast" hidden class="rounded-md bg-light-surface-container-low border border-light-primary/30 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm min-w-0">
+              <span class="material-symbols-outlined text-[20px] text-success shrink-0" aria-hidden="true">check_circle</span>
+              <p id="publish-toast-text" class="font-body text-body-md text-light-on-surface text-pretty truncate" data-design-text-token="body-md">Listing published to the map database.</p>
+            </div>
+            <a href="../map-search/MapSearch.html" onclick="prepareMainMapFocus()" class="shrink-0 px-gutter-sm py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change cursor-pointer">
+              Open Main Map
+            </a>
+          </div>
+
+          <button id="publish-btn" type="button" onclick="publishListing()" class="w-full inline-flex items-center justify-center gap-gutter-xs py-gutter-md px-gutter-lg rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span id="publish-btn-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">publish</span>
+            <span id="publish-btn-label" data-design-text-token="label-lg">Publish to Map</span>
+          </button>
+
+          <div id="published-preview-list" class="space-y-gutter-xs"></div>
+        </div>
+      </section>
+
+      <!-- TAB 3: INCOMING REQUESTS -->
+      <section id="panel-requests" hidden class="space-y-gutter-md">
+        <!-- Filter Chips -->
+        <div class="flex items-center gap-gutter-xs overflow-x-auto pb-1">
+          <button type="button" onclick="filterRequests(this, &#39;all&#39;)" class="req-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0">All (3)</button>
+          <button type="button" onclick="filterRequests(this, &#39;landlord&#39;)" class="req-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm shrink-0">Landlords</button>
+          <button type="button" onclick="filterRequests(this, &#39;broker&#39;)" class="req-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm shrink-0">Brokers</button>
+          <button type="button" onclick="filterRequests(this, &#39;viewing&#39;)" class="req-filter-btn px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm shrink-0">Viewings</button>
+        </div>
+
+        <!-- Request Cards -->
+        <div id="requests-list" class="space-y-gutter-md">
+
+          <!-- Request 1: Landlord Submission -->
+          <article data-req-type="landlord" class="req-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md space-y-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="min-w-0">
+                <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm mb-1" data-design-text-token="label-sm">Landlord Submission</span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">3-Bed Flat • Lekki Phase 1</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Chinedu Okafor • ₦ 4,500,000 / yr</p>
+              </div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAz5mx3lpTW0WZ5WKqlHo5_4v6YVT8UmmOYuLsJ6Xq1YEsC1U0_fHGba-PpOwAWnJb4jbZAlAl-wCm81TFJurc717TPo0MW3B0IwViCJf_J4yvnwxkxNxwTLUHUpL4CkUw5Hl896DOoCxa4B69AvBudc9VxrRXaj6zv5xrIHEKWTcKuUW0Q9cHa_0o7ADXdodi_A_TbJm828wL75fkA-bpXTMkR1-5SSsNysOSBgG6rnv8l3kaLJmLI" alt="Lekki flat" class="w-16 h-16 rounded-sm object-cover shrink-0 border border-light-outline-variant">
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Title deed and 4 photos attached. Ready for map placement.</p>
+            <div class="req-actions grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button type="button" onclick="handleRequestAction(this, &#39;approved&#39;)" class="py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">Approve &amp; Add</button>
+              <button type="button" onclick="handleRequestAction(this, &#39;declined&#39;)" class="py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">Decline</button>
+            </div>
+            <p class="req-status hidden font-label text-label-sm text-success" data-design-text-token="label-sm"></p>
+          </article>
+
+          <!-- Request 2: Broker Lead -->
+          <article data-req-type="broker" class="req-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md space-y-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="min-w-0">
+                <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-secondary/15 text-light-secondary font-label text-label-sm mb-1" data-design-text-token="label-sm">Broker Intake</span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">4-Bed Duplex • Maitama, Abuja</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Amina Bello • ₦ 185,000,000 Sale</p>
+              </div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrATRXdkj3VcaiGYG0U6zgWdgbhvglOk6hKkcaypQfIU9-dOxNLFYcFk8kkx5F0E2nGCU62STTjBbeDyNt9JNFaHqw6nktklpYnFK8O0LVC9Uz3877LlLtdUFNXMTKTgLdrAFuxUNF0ihch6fUCwBT6W3rpJpCN4wxb5t1_kaWRGuAzN9nZx58ROQ3UZmqJblglY_IU1qKEy5JZUKvLR7lDTEop8xeqy5XPUTKPr9rI_el4Hf4wcj1QljGk" alt="Abuja duplex" class="w-16 h-16 rounded-sm object-cover shrink-0 border border-light-outline-variant">
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">C of O verified. Broker requests map pin &amp; inspection slot.</p>
+            <div class="req-actions grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button type="button" onclick="handleRequestAction(this, &#39;approved&#39;)" class="py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">Approve &amp; Add</button>
+              <button type="button" onclick="handleRequestAction(this, &#39;declined&#39;)" class="py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">Decline</button>
+            </div>
+            <p class="req-status hidden font-label text-label-sm text-success" data-design-text-token="label-sm"></p>
+          </article>
+
+          <!-- Request 3: Viewing Request -->
+          <article data-req-type="viewing" class="req-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md space-y-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="min-w-0">
+                <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm mb-1" data-design-text-token="label-sm">Viewing Request</span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">2-Bed Apt • Victoria Island</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Tunde Adeyemi • Tomorrow 11:00</p>
+              </div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDd7-mYTr2o5oGyUnKYjFFxj-h9TIVSc_XYjK5WkIXV5sjF3_zGoVOsgha_Rr2fJMytAXEAsE-fySe5-5vT5nmg4F-nbDoV_Y5Xi261qbdpODLlA-kPD6tcHU5RfxCw7VIbI8OkdrnUYFSW36s119mZXiOlDmFEuYgOG2bU45xp7xb3eC8hR_iSHsKRxRy1Y43J15cGFudSOcQXBmLVKcOf9PJ3ASZtpUxBGoqMnBWKLEi6UJln" alt="Victoria Island apartment" class="w-16 h-16 rounded-sm object-cover shrink-0 border border-light-outline-variant">
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Client wants to inspect property and meet legal advisor.</p>
+            <div class="req-actions grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button type="button" onclick="handleRequestAction(this, &#39;approved&#39;)" class="py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">Confirm Slot</button>
+              <button type="button" onclick="handleRequestAction(this, &#39;declined&#39;)" class="py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">Reschedule</button>
+            </div>
+            <p class="req-status hidden font-label text-label-sm text-success" data-design-text-token="label-sm"></p>
+          </article>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Primary navigation" class="sticky bottom-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant grid grid-cols-4 h-16">
+      <a href="../map-search/MapSearch.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">map</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Map</span>
+      </a>
+      <a href="../saved-alerts/SavedAlerts.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite_border</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Saved</span>
+      </a>
+      <a href="../legal-service/LegalService.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">gavel</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Legal</span>
+      </a>
+      <a href="../profile/Profile.html" class="flex flex-col items-center justify-center gap-0.5 text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <!-- Published Property Details Modal -->
+  <div id="listing-details-modal" hidden class="fixed inset-0 z-50 bg-bird-navy/60 flex items-end sm:items-center justify-center p-0 sm:p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-prop-title" onclick="if (event.target === this) closeListingDetails()">
+    <div class="w-full max-w-[390px] bg-light-surface-container-lowest rounded-t-xl sm:rounded-xl border border-light-outline-variant shadow-lg overflow-hidden max-h-[751px] flex flex-col" data-stitch-vh="max-h-[751px]===max-h-[85vh]">
+      <div class="flex items-center justify-between px-gutter-md py-gutter-sm border-b border-light-outline-variant">
+        <div class="flex items-center gap-gutter-xs">
+          <span id="modal-prop-deal" class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">Rent</span>
+          <span id="modal-prop-city" class="font-label text-label-sm text-light-on-surface-variant">Lagos</span>
+        </div>
+        <button type="button" onclick="closeListingDetails()" aria-label="Close details" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center hover:bg-light-surface-container cursor-pointer">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="overflow-y-auto p-gutter-md space-y-gutter-md">
+        <div id="modal-prop-photos" class="space-y-gutter-xs"></div>
+
+        <div>
+          <h3 id="modal-prop-title" class="font-display text-headline-sm text-light-on-surface"></h3>
+          <p id="modal-prop-price" class="font-mono text-title-lg text-light-primary tabular-nums mt-1"></p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="rounded-md bg-light-surface-container-low p-gutter-sm">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Bedrooms / Type</p>
+            <p id="modal-prop-beds" class="font-title text-title-md text-light-on-surface mt-0.5"></p>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low p-gutter-sm">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Area</p>
+            <p id="modal-prop-sqm" class="font-mono text-title-md text-light-on-surface tabular-nums mt-0.5"></p>
+          </div>
+        </div>
+
+        <div class="rounded-md bg-light-surface-container-low p-gutter-sm space-y-1">
+          <p class="font-label text-label-sm text-light-on-surface-variant">Property Details &amp; Verification Notes</p>
+          <p id="modal-prop-desc" class="font-body text-body-md text-light-on-surface text-pretty"></p>
+        </div>
+
+        <div class="rounded-md bg-light-primary/10 border border-light-primary/20 px-gutter-sm py-gutter-xs flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[18px] text-success" aria-hidden="true">map</span>
+          <span class="font-label text-label-sm text-light-primary">Synced to live map</span>
+        </div>
+      </div>
+
+      <div class="px-gutter-md py-gutter-sm border-t border-light-outline-variant grid grid-cols-2 gap-gutter-sm bg-light-surface-container-lowest">
+        <a href="../map-search/MapSearch.html" onclick="prepareMainMapFocus(activeModalListingId)" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">map</span>
+          <span>Open Main Map</span>
+        </a>
+        <button type="button" onclick="closeListingDetails()" class="py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change cursor-pointer">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CUSTOM_LISTINGS_KEY = 'myhome_custom_listings';
+    let publishedListings = [];
+    let activeModalListingId = null;
+
+    const CITY_COORDS = {
+      lagos: [3.47684, 6.44355],
+      abuja: [7.42179, 9.06475],
+      ph: [7.00608, 4.82791]
+    };
+
+    const DISTRICT_COORDS = [
+      { keys: ['adeola odeku'], coords: [3.4167, 6.4272] },
+      { keys: ['akin adesola'], coords: [3.4219, 6.4281] },
+      { keys: ['ahmadu bello way'], coords: [3.4136, 6.4227] },
+      { keys: ['ozumba mbadiwe'], coords: [3.4342, 6.4368] },
+      { keys: ['sanusi fafunwa'], coords: [3.4265, 6.4314] },
+      { keys: ['kofo abayomi'], coords: [3.4158, 6.4335] },
+      { keys: ['ligali ayorinde'], coords: [3.4435, 6.4262] },
+      { keys: ['victoria island', 'vi '], coords: [3.4219, 6.4281] },
+      { keys: ['banana island'], coords: [3.4525, 6.4622] },
+      { keys: ['bourdillon'], coords: [3.4346, 6.4549] },
+      { keys: ['awolowo road', 'awolowo rd'], coords: [3.4182, 6.4432] },
+      { keys: ['glover road', 'glover rd'], coords: [3.4391, 6.4518] },
+      { keys: ['old ikoyi', 'ikoyi'], coords: [3.4346, 6.4549] },
+      { keys: ['admiralty way'], coords: [3.4735, 6.4425] },
+      { keys: ['freedom way'], coords: [3.4658, 6.4352] },
+      { keys: ['bisola durosinmi', 'lekki phase 1', 'lekki 1', 'lekki'], coords: [3.4735, 6.4425] },
+      { keys: ['chevron', 'lekki phase 2', 'ikate', 'elegushi'], coords: [3.5162, 6.4375] },
+      { keys: ['ajah', 'sangotedo'], coords: [3.5752, 6.4698] },
+      { keys: ['allen avenue', 'allen ave'], coords: [3.3532, 6.6018] },
+      { keys: ['oba akran'], coords: [3.3389, 6.6124] },
+      { keys: ['isaac john'], coords: [3.3578, 6.5772] },
+      { keys: ['ikeja gra', 'ikeja'], coords: [3.3515, 6.5833] },
+      { keys: ['herbert macaulay'], coords: [3.3772, 6.5095] },
+      { keys: ['yaba'], coords: [3.3772, 6.5095] },
+      { keys: ['bode thomas', 'adeniran ogunsanya', 'surulere'], coords: [3.3516, 6.4972] },
+      { keys: ['magodo'], coords: [3.3788, 6.6184] },
+      { keys: ['gbagada'], coords: [3.3869, 6.5569] },
+      { keys: ['aguiyi ironsi', 'maitama'], coords: [7.4934, 9.0882] },
+      { keys: ['aminu kano'], coords: [7.4792, 9.0765] },
+      { keys: ['ademola adetokunbo', 'wuse ii', 'wuse 2', 'wuse'], coords: [7.4825, 9.0742] },
+      { keys: ['yakubu gowon', 'asokoro'], coords: [7.5248, 9.0467] },
+      { keys: ['jabi'], coords: [7.4218, 9.0648] },
+      { keys: ['gwarinpa'], coords: [7.4052, 9.1088] },
+      { keys: ['katampe'], coords: [7.4562, 9.1065] },
+      { keys: ['garki'], coords: [7.4898, 9.0319] },
+      { keys: ['tombia', 'new gra'], coords: [7.0052, 4.8255] },
+      { keys: ['forces avenue', 'old gra'], coords: [7.0124, 4.7892] },
+      { keys: ['aba road', 'aba rd'], coords: [7.0068, 4.8152] },
+      { keys: ['peter odili'], coords: [7.0392, 4.8035] },
+      { keys: ['ada george'], coords: [6.9825, 4.8412] },
+      { keys: ['rumuodara'], coords: [7.0345, 4.8615] }
+    ];
+
+    function getCityKey(cityName) {
+      const s = String(cityName || 'Lagos').toLowerCase();
+      if (s.includes('abuja')) return 'abuja';
+      if (s.includes('port') || s === 'ph') return 'ph';
+      return 'lagos';
+    }
+
+    function resolveFallbackCoords(address, city) {
+      const hay = (String(address || '') + ' ' + String(city || '')).toLowerCase();
+      for (let i = 0; i < DISTRICT_COORDS.length; i++) {
+        const entry = DISTRICT_COORDS[i];
+        for (let j = 0; j < entry.keys.length; j++) {
+          if (hay.includes(entry.keys[j])) {
+            return { lng: entry.coords[0], lat: entry.coords[1], source: 'Street/District match' };
+          }
+        }
+      }
+      const ck = getCityKey(city);
+      const base = CITY_COORDS[ck] || CITY_COORDS.lagos;
+      return { lng: base[0], lat: base[1], source: 'City center' };
+    }
+
+    const CITY_BOUNDS = {
+      lagos: { minLng: 3.10, maxLng: 3.70, minLat: 6.38, maxLat: 6.72, center: [3.4219, 6.4281] },
+      abuja: { minLng: 7.25, maxLng: 7.65, minLat: 8.95, maxLat: 9.20, center: [7.4951, 9.0579] },
+      ph: { minLng: 6.90, maxLng: 7.15, minLat: 4.72, maxLat: 4.95, center: [7.0134, 4.8156] }
+    };
+
+    function isInCityBounds(lng, lat, ck) {
+      const b = CITY_BOUNDS[ck] || CITY_BOUNDS.lagos;
+      return !isNaN(lng) && !isNaN(lat) && lng >= b.minLng && lng <= b.maxLng && lat >= b.minLat && lat <= b.maxLat;
+    }
+
+    async function fetchNominatim(query, ck, allowGeneric) {
+      const b = CITY_BOUNDS[ck] || CITY_BOUNDS.lagos;
+      const viewbox = b.minLng + ',' + b.maxLat + ',' + b.maxLng + ',' + b.minLat;
+      const url = 'https://nominatim.openstreetmap.org/search?format=json&limit=5&addressdetails=1&countrycodes=ng&bounded=1&viewbox=' + viewbox + '&q=' + encodeURIComponent(query);
+      try {
+        const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+        const timer = ctrl ? setTimeout(function() { ctrl.abort(); }, 4500) : null;
+        const res = await fetch(url, {
+          headers: { 'Accept': 'application/json' },
+          signal: ctrl ? ctrl.signal : undefined
+        });
+        if (timer) clearTimeout(timer);
+        if (res && res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data) && data.length > 0) {
+            const valid = data.filter(function(item) {
+              return isInCityBounds(parseFloat(item.lon), parseFloat(item.lat), ck);
+            });
+            const streetMatch = valid.find(function(item) {
+              const cls = item.class || '';
+              const tp = item.type || '';
+              return cls === 'highway' || cls === 'building' || cls === 'amenity' || cls === 'shop' || cls === 'office' || tp === 'house' || tp === 'residential' || (item.address && item.address.road);
+            });
+            const chosen = streetMatch || (allowGeneric ? valid[0] : null);
+            if (chosen) {
+              return { lng: +parseFloat(chosen.lon).toFixed(6), lat: +parseFloat(chosen.lat).toFixed(6), source: 'Street match' };
+            }
+          }
+        }
+      } catch (e) {}
+      return null;
+    }
+
+    async function fetchPhoton(query, ck) {
+      const b = CITY_BOUNDS[ck] || CITY_BOUNDS.lagos;
+      const url = 'https://photon.komoot.io/api/?q=' + encodeURIComponent(query) + '&lat=' + b.center[1] + '&lon=' + b.center[0] + '&limit=5';
+      try {
+        const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+        const timer = ctrl ? setTimeout(function() { ctrl.abort(); }, 4000) : null;
+        const res = await fetch(url, { signal: ctrl ? ctrl.signal : undefined });
+        if (timer) clearTimeout(timer);
+        if (res && res.ok) {
+          const data = await res.json();
+          const features = (data && Array.isArray(data.features)) ? data.features : [];
+          const valid = features.filter(function(f) {
+            const coords = f && f.geometry && f.geometry.coordinates;
+            return Array.isArray(coords) && coords.length >= 2 && isInCityBounds(parseFloat(coords[0]), parseFloat(coords[1]), ck);
+          });
+          const streetFeature = valid.find(function(f) {
+            const p = f.properties || {};
+            return p.osm_key === 'highway' || p.osm_key === 'building' || p.type === 'street' || p.type === 'house' || Boolean(p.street);
+          });
+          const chosen = streetFeature || valid[0];
+          if (chosen) {
+            const coords = chosen.geometry.coordinates;
+            return { lng: +parseFloat(coords[0]).toFixed(6), lat: +parseFloat(coords[1]).toFixed(6), source: 'Street match' };
+          }
+        }
+      } catch (e) {}
+      return null;
+    }
+
+    async function geocodeAddress(address, city) {
+      const cleanAddr = String(address || '').trim();
+      const fallback = resolveFallbackCoords(cleanAddr, city);
+      if (!cleanAddr) return fallback;
+
+      const ck = getCityKey(city);
+      const cityName = city || 'Lagos';
+      const exactHit = await fetchNominatim(cleanAddr + ', ' + cityName + ', Nigeria', ck, false);
+      if (exactHit) return exactHit;
+
+      const stripped = cleanAddr
+        .replace(/^(plot|no\.?|number|house|flat|block|suite|#)?\s*[a-z0-9/-]*\d+[a-z0-9/-]*\s*[,/-]?\s*/i, '')
+        .replace(/[\s,/-]+(plot|no\.?|number|house|flat|block|suite|#)?\s*\d+[a-z0-9/-]*$/i, '')
+        .trim();
+      if (stripped && stripped.toLowerCase() !== cleanAddr.toLowerCase()) {
+        const streetHit = await fetchNominatim(stripped + ', ' + cityName + ', Nigeria', ck, false);
+        if (streetHit) return streetHit;
+      }
+
+      const firstPart = (stripped || cleanAddr).split(',')[0].trim();
+      if (firstPart && firstPart.toLowerCase() !== (stripped || cleanAddr).toLowerCase()) {
+        const partHit = await fetchNominatim(firstPart + ', ' + cityName + ', Nigeria', ck, false);
+        if (partHit) return partHit;
+      }
+
+      const photonHit = await fetchPhoton((stripped || cleanAddr) + ', ' + cityName + ', Nigeria', ck);
+      if (photonHit) return photonHit;
+
+      return fallback;
+    }
+
+    function prepareMainMapFocus(focusId) {
+      closeListingDetails();
+      const targetItem = focusId
+        ? publishedListings.find(function(x) { return Number(x.id) === Number(focusId); })
+        : publishedListings[publishedListings.length - 1];
+      try {
+        if (targetItem && targetItem.id) {
+          localStorage.setItem('myhome_focus_listing_id', String(targetItem.id));
+        }
+      } catch (e) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, function(ch) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
+      });
+    }
+
+    function loadStoredListings() {
+      try {
+        const raw = localStorage.getItem(CUSTOM_LISTINGS_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch (e) {}
+      return [];
+    }
+
+    function saveStoredListings(list) {
+      try {
+        localStorage.setItem(CUSTOM_LISTINGS_KEY, JSON.stringify(list));
+      } catch (e) {}
+    }
+
+    function switchAdminTab(tab) {
+      const panels = ['stats', 'add', 'requests'];
+      panels.forEach(p => {
+        const panel = document.getElementById('panel-' + p);
+        const btn = document.getElementById('tab-btn-' + p);
+        const isActive = p === tab;
+        if (panel) panel.hidden = !isActive;
+        if (btn) {
+          btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          btn.classList.toggle('bg-light-primary', isActive);
+          btn.classList.toggle('text-light-on-primary', isActive);
+          btn.classList.toggle('text-light-on-surface-variant', !isActive);
+        }
+      });
+    }
+
+    function selectAdminDeal(btn) {
+      document.querySelectorAll('.admin-deal-btn').forEach(el => {
+        const isSelected = el === btn;
+        el.classList.toggle('bg-light-primary', isSelected);
+        el.classList.toggle('text-light-on-primary', isSelected);
+        el.classList.toggle('bg-light-surface-container-lowest', !isSelected);
+        el.classList.toggle('text-light-on-surface', !isSelected);
+        el.classList.toggle('border', !isSelected);
+        el.classList.toggle('border-light-outline-variant', !isSelected);
+      });
+    }
+
+    function updatePhotoCount() {
+      const grid = document.getElementById('photo-grid');
+      const label = document.getElementById('photo-count-label');
+      if (!grid || !label) return;
+      const count = grid.querySelectorAll('img').length;
+      label.textContent = count + ' selected';
+    }
+
+    function removePhotoTile(btn) {
+      const tile = btn.closest('div');
+      if (tile) tile.remove();
+      updatePhotoCount();
+    }
+
+    function triggerPhotoUpload() {
+      const input = document.getElementById('photo-file-input');
+      if (input) input.click();
+    }
+
+    function handlePhotoUpload(input) {
+      const files = input && input.files ? Array.from(input.files) : [];
+      const grid = document.getElementById('photo-grid');
+      const addBtn = document.getElementById('add-photo-btn');
+      if (!grid || !addBtn || !files.length) return;
+
+      files.forEach(function(file) {
+        if (!file.type || !file.type.startsWith('image/')) return;
+        const reader = new FileReader();
+        reader.onload = function(ev) {
+          const dataUrl = ev.target && ev.target.result;
+          if (!dataUrl) return;
+          const tile = document.createElement('div');
+          tile.className = 'relative rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low aspect-square';
+          tile.innerHTML =
+            '<img src="' + dataUrl + '" alt="' + escapeHtml(file.name) + '" class="w-full h-full object-cover" />' +
+            '<button type="button" onclick="removePhotoTile(this)" aria-label="Remove photo" class="absolute top-1 right-1 w-6 h-6 rounded-full bg-bird-navy/80 text-white flex items-center justify-center cursor-pointer">' +
+            '<span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>' +
+            '</button>';
+          grid.insertBefore(tile, addBtn);
+          updatePhotoCount();
+        };
+        reader.readAsDataURL(file);
+      });
+      input.value = '';
+    }
+
+    function renderPublishedPreviewCard(item) {
+      const previewList = document.getElementById('published-preview-list');
+      if (!previewList) return;
+      const thumbHtml = (item.photos && item.photos.length > 0)
+        ? '<img src="' + item.photos[0] + '" alt="' + escapeHtml(item.title) + '" class="w-12 h-12 rounded-sm object-cover shrink-0 border border-light-outline-variant" />'
+        : '<div class="w-12 h-12 rounded-sm bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center shrink-0 text-light-on-surface-variant"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">home_work</span></div>';
+
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.setAttribute('onclick', 'openListingDetails(' + item.id + ')');
+      card.className = 'w-full text-left rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-sm hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change cursor-pointer';
+      card.innerHTML =
+        thumbHtml +
+        '<div class="min-w-0 flex-1">' +
+        '<p class="font-title text-label-lg text-light-on-surface truncate">' + escapeHtml(item.title) + '</p>' +
+        '<p class="font-mono text-label-sm text-light-primary tabular-nums">₦ ' + escapeHtml(item.price) + ' • ' + escapeHtml(item.deal) + ' • ' + escapeHtml(item.beds) + '</p>' +
+        '</div>' +
+        '<span class="material-symbols-outlined text-[20px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>';
+      previewList.prepend(card);
+    }
+
+    function openListingDetails(id) {
+      const item = publishedListings.find(function(x) { return Number(x.id) === Number(id); });
+      if (!item) return;
+      activeModalListingId = item.id;
+
+      const modal = document.getElementById('listing-details-modal');
+      const dealEl = document.getElementById('modal-prop-deal');
+      const cityEl = document.getElementById('modal-prop-city');
+      const titleEl = document.getElementById('modal-prop-title');
+      const priceEl = document.getElementById('modal-prop-price');
+      const bedsEl = document.getElementById('modal-prop-beds');
+      const sqmEl = document.getElementById('modal-prop-sqm');
+      const descEl = document.getElementById('modal-prop-desc');
+      const photosEl = document.getElementById('modal-prop-photos');
+
+      if (dealEl) dealEl.textContent = item.deal;
+      if (cityEl) cityEl.textContent = item.city;
+      if (titleEl) titleEl.textContent = item.title;
+      if (priceEl) priceEl.textContent = '₦ ' + item.price + (item.deal === 'Rent' ? ' / yr' : '');
+      if (bedsEl) bedsEl.textContent = item.beds;
+      if (sqmEl) sqmEl.textContent = (item.sqm || '—') + ' sqm';
+      if (descEl) descEl.textContent = item.desc || 'No verification notes added.';
+
+      if (photosEl) {
+        if (item.photos && item.photos.length > 0) {
+          photosEl.innerHTML = item.photos.map(function(src, idx) {
+            return '<img src="' + src + '" alt="Property photo ' + (idx + 1) + '" class="w-full h-44 rounded-md object-cover border border-light-outline-variant" />';
+          }).join('');
+        } else {
+          photosEl.innerHTML =
+            '<div class="w-full h-28 rounded-md bg-light-surface-container-low border border-dashed border-light-outline-variant flex flex-col items-center justify-center gap-1 text-light-on-surface-variant">' +
+            '<span class="material-symbols-outlined text-[28px]" aria-hidden="true">no_photography</span>' +
+            '<span class="font-label text-label-sm">No photos attached</span>' +
+            '</div>';
+        }
+      }
+
+      if (modal) modal.hidden = false;
+    }
+
+    function closeListingDetails() {
+      const modal = document.getElementById('listing-details-modal');
+      if (modal) modal.hidden = true;
+    }
+
+    async function publishListing() {
+      const toast = document.getElementById('publish-toast');
+      const toastText = document.getElementById('publish-toast-text');
+      const liveStat = document.getElementById('stat-live-count');
+      const btn = document.getElementById('publish-btn');
+      const btnIcon = document.getElementById('publish-btn-icon');
+      const btnLabel = document.getElementById('publish-btn-label');
+
+      const city = (document.getElementById('admin-city') || {}).value || 'Lagos';
+      const beds = (document.getElementById('admin-beds') || {}).value || '3 Beds';
+      const titleInput = document.getElementById('admin-title');
+      const priceInput = document.getElementById('admin-price');
+      const sqmInput = document.getElementById('admin-sqm');
+      const descInput = document.getElementById('admin-desc');
+      const title = (titleInput && titleInput.value.trim()) ? titleInput.value.trim() : 'Lekki Phase 1, Admiralty Way';
+      const price = (priceInput && priceInput.value.trim()) ? priceInput.value.trim() : '4,500,000';
+      const sqm = (sqmInput && sqmInput.value.trim()) ? sqmInput.value.trim() : '145';
+      const desc = (descInput && descInput.value.trim()) ? descInput.value.trim() : '';
+      const dealBtn = document.querySelector('.admin-deal-btn.bg-light-primary');
+      const deal = dealBtn ? dealBtn.textContent.trim() : 'Rent';
+
+      if (btn) btn.disabled = true;
+      if (btnIcon) btnIcon.textContent = 'my_location';
+      if (btnLabel) btnLabel.textContent = 'Locating address...';
+
+      const geo = await geocodeAddress(title, city);
+      if (btn) btn.disabled = false;
+
+      const photos = Array.from(document.querySelectorAll('#photo-grid img')).map(function(img) {
+        return img.getAttribute('src');
+      }).filter(Boolean);
+
+      const newItem = {
+        id: Date.now(),
+        city: city,
+        beds: beds,
+        title: title,
+        price: price,
+        sqm: sqm,
+        desc: desc,
+        deal: deal,
+        lng: geo.lng,
+        lat: geo.lat,
+        geoSource: geo.source,
+        photos: photos
+      };
+
+      publishedListings.push(newItem);
+      saveStoredListings(publishedListings);
+      renderPublishedPreviewCard(newItem);
+
+      if (toastText) {
+        toastText.textContent = 'Pinned (' + geo.source + '): ' + title + ' • ₦ ' + price;
+      }
+      if (toast) toast.hidden = false;
+
+      if (liveStat) {
+        const val = parseInt(liveStat.textContent || '124', 10);
+        liveStat.textContent = String(val + 1);
+      }
+
+      if (btnIcon) btnIcon.textContent = 'check_circle';
+      if (btnLabel) btnLabel.textContent = 'Published to Map';
+      if (btn) {
+        btn.classList.remove('bg-light-primary', 'hover:bg-light-primary-container');
+        btn.classList.add('bg-success');
+        setTimeout(function() {
+          if (btnIcon) btnIcon.textContent = 'publish';
+          if (btnLabel) btnLabel.textContent = 'Publish Another Listing';
+          btn.classList.remove('bg-success');
+          btn.classList.add('bg-light-primary', 'hover:bg-light-primary-container');
+        }, 1600);
+      }
+    }
+
+    (function initStoredListings() {
+      publishedListings = loadStoredListings();
+      publishedListings.forEach(renderPublishedPreviewCard);
+    })();
+
+    function filterRequests(btn, type) {
+      document.querySelectorAll('.req-filter-btn').forEach(el => {
+        const isActive = el === btn;
+        el.classList.toggle('bg-light-primary', isActive);
+        el.classList.toggle('text-light-on-primary', isActive);
+        el.classList.toggle('bg-light-surface-container-lowest', !isActive);
+        el.classList.toggle('text-light-on-surface', !isActive);
+        el.classList.toggle('border', !isActive);
+        el.classList.toggle('border-light-outline-variant', !isActive);
+      });
+      document.querySelectorAll('.req-card').forEach(card => {
+        const match = type === 'all' || card.dataset.reqType === type;
+        card.hidden = !match;
+      });
+    }
+
+    function handleRequestAction(btn, action) {
+      const card = btn.closest('.req-card');
+      if (!card) return;
+      const actions = card.querySelector('.req-actions');
+      const status = card.querySelector('.req-status');
+      if (actions) actions.hidden = true;
+      if (status) {
+        status.classList.remove('hidden');
+        if (action === 'approved') {
+          status.textContent = 'Approved — added to live queue';
+          status.classList.remove('text-light-error');
+          status.classList.add('text-success');
+        } else {
+          status.textContent = 'Declined / marked for follow-up';
+          status.classList.remove('text-success');
+          status.classList.add('text-light-error');
+        }
+      }
+      const badge = document.getElementById('req-count-badge');
+      const pendingStat = document.getElementById('stat-pending-count');
+      if (badge) {
+        const next = Math.max(0, parseInt(badge.textContent || '3', 10) - 1);
+        badge.textContent = String(next);
+        if (pendingStat) pendingStat.textContent = String(next);
+      }
+    }
+  </script>
+
+
+</body></html>

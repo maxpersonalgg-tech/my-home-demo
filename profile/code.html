@@ -1,0 +1,913 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Home — Profile &amp; Owner Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#0F6B4B',
+        'warning': '#D97706',
+        'pin-rent': '#FACC15',
+        'pin-selected': '#DC2626',
+        'pin-ring': '#F87171',
+        'bird-navy': '#0F172A',
+        'bird-slate': '#1E293B',
+        'lion-cream': '#FEF3C7',
+        'light-primary': '#005137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6B4B',
+        'light-on-primary-container': '#97E9C0',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#76302F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#934745',
+        'light-on-tertiary-container': '#FFCCC8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D7DBD6',
+        'light-surface-bright': '#F7FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A72',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#86D7AF',
+        'dark-primary': '#86D7AF',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#0F6B4B',
+        'dark-on-primary-container': '#97E9C0',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB3AF',
+        'dark-on-tertiary': '#591B1B',
+        'dark-tertiary-container': '#934745',
+        'dark-on-tertiary-container': '#FFCCC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#106C4B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif Caption"', 'sans-serif'],
+        'headline': ['"PT Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-price': ['15px', { lineHeight: '20px', letterSpacing: '-0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif+Caption&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="relative min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface overflow-x-hidden flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <h1 class="font-display text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Profile</h1>
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <a href="../map-search/MapSearch.html" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">map</span>
+          <span data-design-text-token="label-sm">Map</span>
+        </a>
+        <button type="button" onclick="toggleSettingsNote()" aria-label="Settings" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg">
+      <div id="profile-main-view" class="space-y-gutter-lg">
+      <div id="settings-note" hidden class="rounded-sm bg-light-primary/10 border border-light-primary/20 p-gutter-sm font-body text-body-md text-light-primary">
+        New property alerts and account status are active.
+      </div>
+
+      <!-- Identity Block -->
+      <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex items-center gap-gutter-md">
+        <img src="data:image/jpeg;base64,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" alt="Chinedu Okafor" class="w-14 h-14 rounded-full object-cover border border-light-outline-variant shrink-0">
+        <div class="min-w-0 flex-1 space-y-gutter-xs">
+          <h2 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">Chinedu Okafor</h2>
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary">
+            <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Verified Member</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- City / Region Scope across Nigeria -->
+      <section aria-label="Search cities" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Nigerian Cities</h2>
+          <button type="button" onclick="selectAllCities()" class="font-label text-label-sm text-light-primary hover:underline" data-design-text-token="label-sm">Nationwide</button>
+        </div>
+        <div class="flex flex-wrap gap-gutter-xs">
+          <button type="button" data-city="Lagos" onclick="toggleCity(this)" class="city-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">Lagos</button>
+          <button type="button" data-city="Abuja" onclick="toggleCity(this)" class="city-chip px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">Abuja</button>
+          <button type="button" data-city="Port Harcourt" onclick="toggleCity(this)" class="city-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change">Port Harcourt</button>
+          <button type="button" data-city="Ibadan" onclick="toggleCity(this)" class="city-chip px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change">Ibadan</button>
+        </div>
+      </section>
+
+      <!-- Chosen Properties Shortcut -->
+      <section aria-label="Chosen properties" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Chosen Properties</h2>
+          <span id="profile-chosen-badge" class="font-mono text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">3 selected</span>
+        </div>
+
+        <div id="profile-chosen-shortcut-list" class="space-y-gutter-xs">
+          <button type="button" data-city="Lagos" onclick="openProfileChosen(&#39;lekki&#39;)" class="prof-chosen-item w-full text-left rounded-sm bg-light-surface-container-low hover:bg-light-surface-container p-gutter-md flex items-center justify-between gap-gutter-sm transition-colors">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">3-Bed Apt, Lekki Phase 1</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lagos • ₦ 4.5M / yr • Lawyer Verified</p>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-city="Lagos" onclick="openProfileChosen(&#39;ibejulekki&#39;)" class="prof-chosen-item w-full text-left rounded-sm bg-light-surface-container-low hover:bg-light-surface-container p-gutter-md flex items-center justify-between gap-gutter-sm transition-colors">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">600 sqm Plot, Ibeju-Lekki</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lagos • ₦ 18.5M • Title Verified</p>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-city="Abuja" onclick="openProfileChosen(&#39;maitama&#39;)" class="prof-chosen-item w-full text-left rounded-sm bg-light-surface-container-low hover:bg-light-surface-container p-gutter-md flex items-center justify-between gap-gutter-sm transition-colors">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">4-Bed Duplex, Maitama</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Abuja • ₦ 12M / yr • Lawyer Verified</p>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button type="button" data-city="Port Harcourt" hidden onclick="openProfileChosen(&#39;phgra&#39;)" class="prof-chosen-item w-full text-left rounded-sm bg-light-surface-container-low hover:bg-light-surface-container p-gutter-md flex items-center justify-between gap-gutter-sm transition-colors">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">2-Bed Apt, GRA Phase 2</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Port Harcourt • ₦ 3.2M / yr • Verified</p>
+            </div>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+        </div>
+
+        <p id="profile-chosen-empty" hidden class="font-body text-body-md text-light-on-surface-variant text-center py-gutter-sm">No chosen properties in the selected city yet.</p>
+
+        <button type="button" onclick="openProfileChosen()" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-xs rounded-full bg-light-primary/10 text-light-primary hover:bg-light-primary/20 transition-colors">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Open Chosen Properties</span>
+        </button>
+      </section>
+
+      <!-- Owner Cabinet -->
+      <section aria-label="Owner dashboard" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">List of Properties</h2>
+          <span id="profile-listings-badge" class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">3 on map</span>
+        </div>
+
+        <div id="profile-listings-list" class="space-y-gutter-xs">
+          <div data-city="Lagos" class="prof-listing-item rounded-sm bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">3-Bed Flat, Lekki Phase 1</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lagos • Live on map • 184 views</p>
+            </div>
+            <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm shrink-0" data-design-text-token="label-sm">Verified</span>
+          </div>
+
+          <div data-city="Lagos" class="prof-listing-item rounded-sm bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">2-Bed Flat, Victoria Island</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lagos • Live on map • 96 views</p>
+            </div>
+            <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm shrink-0" data-design-text-token="label-sm">Verified</span>
+          </div>
+
+          <div data-city="Abuja" class="prof-listing-item rounded-sm bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">3-Bed Terrace, Wuse II</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Abuja • Live on map • 112 views</p>
+            </div>
+            <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm shrink-0" data-design-text-token="label-sm">Verified</span>
+          </div>
+
+          <div data-city="Ibadan" hidden class="prof-listing-item rounded-sm bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <p class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">3-Bed Bungalow, Bodija</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Ibadan • Live on map • 64 views</p>
+            </div>
+            <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm shrink-0" data-design-text-token="label-sm">Verified</span>
+          </div>
+        </div>
+
+        <p id="profile-listings-empty" hidden class="font-body text-body-md text-light-on-surface-variant text-center py-gutter-sm">No listed properties in the selected city yet.</p>
+
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openProfileListingRequest()" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_home</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Submit Property Request</span>
+        </button>
+      </section>
+
+      <!-- App Preferences -->
+      <section aria-label="App preferences" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant divide-y divide-light-outline-variant">
+        <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">translate</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Interface Language</span>
+          </div>
+          <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">English (Nigeria)</span>
+        </div>
+        <button type="button" onclick="toggleLegalDeskNote()" class="w-full text-left p-gutter-md flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">support_agent</span>
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">24/7 Support &amp; Legal Desk</span>
+          </div>
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </button>
+        <div id="legal-desk-note" hidden class="p-gutter-md bg-light-primary/5 font-body text-body-md text-light-primary">
+          24/7 Legal &amp; Manager Desk is online: +234 800 MY HOME. Use the Legal tab below to submit documents.
+        </div>
+      </section>
+      </div>
+
+      <!-- Inline Chosen Properties View -->
+      <div id="profile-chosen-view" hidden class="space-y-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <button type="button" onclick="closeProfileSubviews()" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-sm">Back to Profile</span>
+          </button>
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Chosen Properties</span>
+        </div>
+
+        <div id="profile-chosen-cards" class="space-y-gutter-sm">
+          <div data-city="Lagos" class="p-chosen-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+            <button type="button" onclick="openProfileChosenDetail(&#39;lekki&#39;, &#39;chosen&#39;)" class="w-full text-left p-gutter-md hover:bg-light-surface-container-low/50 transition-colors">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="min-w-0">
+                  <p class="font-mono text-mono-price text-light-primary tabular-nums" data-design-text-token="mono-price">₦ 4.5M / yr</p>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">3-Bed Apt, Lekki Phase 1</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lagos • Admiralty Way • Lawyer Verified</p>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+              </div>
+            </button>
+            <div class="border-t border-light-outline-variant px-gutter-md py-gutter-xs bg-light-surface-container-low/40 flex items-center justify-between gap-gutter-sm">
+              <button type="button" onclick="openProfileChosenDetail(&#39;lekki&#39;, &#39;chosen&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:text-light-primary-container transition-colors">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">support_agent</span>
+                <span data-design-text-token="label-sm">Details &amp; Manager</span>
+              </button>
+              <button type="button" onclick="removeProfileChosen(this)" class="px-gutter-sm py-1 rounded-full text-light-error hover:bg-light-error/10 font-label text-label-sm shrink-0">Remove</button>
+            </div>
+          </div>
+
+          <div data-city="Lagos" class="p-chosen-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+            <button type="button" onclick="openProfileChosenDetail(&#39;ibejulekki&#39;, &#39;chosen&#39;)" class="w-full text-left p-gutter-md hover:bg-light-surface-container-low/50 transition-colors">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="min-w-0">
+                  <p class="font-mono text-mono-price text-light-primary tabular-nums" data-design-text-token="mono-price">₦ 18.5M</p>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">600 sqm Plot, Ibeju-Lekki</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lagos • Eleko Beach Road • Title Verified</p>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+              </div>
+            </button>
+            <div class="border-t border-light-outline-variant px-gutter-md py-gutter-xs bg-light-surface-container-low/40 flex items-center justify-between gap-gutter-sm">
+              <button type="button" onclick="openProfileChosenDetail(&#39;ibejulekki&#39;, &#39;chosen&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:text-light-primary-container transition-colors">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">support_agent</span>
+                <span data-design-text-token="label-sm">Details &amp; Manager</span>
+              </button>
+              <button type="button" onclick="removeProfileChosen(this)" class="px-gutter-sm py-1 rounded-full text-light-error hover:bg-light-error/10 font-label text-label-sm shrink-0">Remove</button>
+            </div>
+          </div>
+
+          <div data-city="Abuja" class="p-chosen-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+            <button type="button" onclick="openProfileChosenDetail(&#39;maitama&#39;, &#39;chosen&#39;)" class="w-full text-left p-gutter-md hover:bg-light-surface-container-low/50 transition-colors">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="min-w-0">
+                  <p class="font-mono text-mono-price text-light-primary tabular-nums" data-design-text-token="mono-price">₦ 12M / yr</p>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">4-Bed Duplex, Maitama</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Abuja • Mississippi St • Lawyer Verified</p>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+              </div>
+            </button>
+            <div class="border-t border-light-outline-variant px-gutter-md py-gutter-xs bg-light-surface-container-low/40 flex items-center justify-between gap-gutter-sm">
+              <button type="button" onclick="openProfileChosenDetail(&#39;maitama&#39;, &#39;chosen&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:text-light-primary-container transition-colors">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">support_agent</span>
+                <span data-design-text-token="label-sm">Details &amp; Manager</span>
+              </button>
+              <button type="button" onclick="removeProfileChosen(this)" class="px-gutter-sm py-1 rounded-full text-light-error hover:bg-light-error/10 font-label text-label-sm shrink-0">Remove</button>
+            </div>
+          </div>
+
+          <div data-city="Port Harcourt" hidden class="p-chosen-card rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+            <button type="button" onclick="openProfileChosenDetail(&#39;phgra&#39;, &#39;chosen&#39;)" class="w-full text-left p-gutter-md hover:bg-light-surface-container-low/50 transition-colors">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="min-w-0">
+                  <p class="font-mono text-mono-price text-light-primary tabular-nums" data-design-text-token="mono-price">₦ 3.2M / yr</p>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">2-Bed Apt, GRA Phase 2</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Port Harcourt • Tombia St • Verified</p>
+                </div>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+              </div>
+            </button>
+            <div class="border-t border-light-outline-variant px-gutter-md py-gutter-xs bg-light-surface-container-low/40 flex items-center justify-between gap-gutter-sm">
+              <button type="button" onclick="openProfileChosenDetail(&#39;phgra&#39;, &#39;chosen&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary hover:text-light-primary-container transition-colors">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">support_agent</span>
+                <span data-design-text-token="label-sm">Details &amp; Manager</span>
+              </button>
+              <button type="button" onclick="removeProfileChosen(this)" class="px-gutter-sm py-1 rounded-full text-light-error hover:bg-light-error/10 font-label text-label-sm shrink-0">Remove</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="profile-chosen-feedback" hidden class="rounded-sm bg-light-primary/10 border border-light-primary/20 p-gutter-md font-body text-body-md text-light-primary"></div>
+      </div>
+
+      <!-- Inline Property Detail & Manager Contact View -->
+      <div id="profile-chosen-detail-view" hidden class="space-y-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <button type="button" onclick="backFromProfileDetail()" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+            <span id="prof-detail-back-lbl" data-design-text-token="label-sm">Back to Profile</span>
+          </button>
+          <span id="prof-detail-area-pill" class="font-label text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">Lekki Phase 1</span>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="relative rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-high">
+          <img id="prof-detail-hero-img" src="https://lh3.googleusercontent.com/aida/ALJJyrD3SuGsnEREX1HhJfm6ZzhLekTZp6toUlFPYAv7Oy07E26lFQw22FyLu4YFVcy-2R3DXfXEDNRRaevGH8NoXRMcT2-HhRxqmWWnThmNWr3gmVd27ehcwsWSKQ4QD4J8gWCnlTHYc6jTY98Soid8OU5fWq9oZGAxIGQg-ROzDjT-DVyEQpzumeHjigQG6LRpL8piJaJHhIZ6wroHxLq8a2m_iNikZZB9bSyG4puUcVKchLo4OVcrAA" alt="Property photo" class="w-full h-48 object-cover">
+          <div class="absolute top-gutter-md left-gutter-md inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary shadow-sm">
+            <span class="material-symbols-outlined text-[15px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+            <span id="prof-detail-badge" class="font-label text-label-sm" data-design-text-token="label-sm">Lawyer Verified</span>
+          </div>
+        </div>
+
+        <!-- Price, Title & Specs -->
+        <section class="space-y-gutter-sm">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <p id="prof-detail-price" class="font-mono text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₦ 4.5M / yr</p>
+            <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Managed by My Home</span>
+          </div>
+          <h2 id="prof-detail-title" class="font-display text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">3-Bedroom Apartment, Lekki Phase 1</h2>
+          <p id="prof-detail-address" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Admiralty Way, Lekki Phase 1, Lagos</p>
+
+          <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-xs">
+            <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm text-center">
+              <p id="prof-detail-spec-1-val" class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">145 sqm</p>
+              <p id="prof-detail-spec-1-lbl" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Area</p>
+            </div>
+            <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm text-center">
+              <p id="prof-detail-spec-2-val" class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">3 Bed</p>
+              <p id="prof-detail-spec-2-lbl" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Bedrooms</p>
+            </div>
+            <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm text-center">
+              <p id="prof-detail-spec-3-val" class="font-mono text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">24/7</p>
+              <p id="prof-detail-spec-3-lbl" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Power &amp; Guard</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Full Property Information -->
+        <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Full Property Information</h3>
+          <p id="prof-detail-summary" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"></p>
+          <div id="prof-detail-bullets" class="rounded-sm bg-light-surface-container-low p-gutter-sm space-y-gutter-xs font-body text-body-md text-light-on-surface-variant"></div>
+        </section>
+
+        <!-- My Home Property Management Contact -->
+        <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-11 h-11 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">support_agent</span>
+            </div>
+            <div class="min-w-0 flex-1">
+              <h3 class="font-title text-title-md text-light-on-surface truncate" data-design-text-token="title-md">My Home Management Team</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">We arrange viewing &amp; contract • 10 mins</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" onclick="bookProfileChosenViewing()" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Book Viewing</span>
+            </button>
+            <button type="button" onclick="callProfileChosenManager()" aria-label="Call manager" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant hover:bg-light-surface-container transition-colors shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-gutter-xs">
+            <input id="prof-chosen-manager-msg" type="text" placeholder="Write a message to the manager..." class="flex-1 rounded-full border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xs font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+            <button type="button" onclick="sendProfileChosenManagerMsg()" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm hover:bg-light-primary/20 transition-colors shrink-0">
+              Send
+            </button>
+          </div>
+
+          <div id="prof-detail-booking-box" hidden class="rounded-sm bg-light-primary/10 border border-light-primary/20 p-gutter-md font-body text-body-md text-light-primary"></div>
+        </section>
+      </div>
+
+      <!-- Inline Database Request View (Submit Property to Managers) -->
+      <div id="profile-listing-view" hidden class="space-y-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <button type="button" onclick="closeProfileSubviews()" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-sm">Back to Profile</span>
+          </button>
+          <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Database Request</span>
+        </div>
+
+        <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+          <div>
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Submit Property to Managers</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Send property details for review and database entry.</p>
+          </div>
+
+          <div class="space-y-gutter-sm">
+            <div>
+              <label for="prof-prop-type" class="block font-label text-label-sm text-light-on-surface mb-1">Property Type</label>
+              <select id="prof-prop-type" class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                <option>Apartment / Flat</option>
+                <option>House / Duplex</option>
+                <option>Land / Plot</option>
+                <option>Commercial Space</option>
+              </select>
+            </div>
+            <div>
+              <label for="prof-prop-area" class="block font-label text-label-sm text-light-on-surface mb-1">Area &amp; Address</label>
+              <input id="prof-prop-area" type="text" placeholder="e.g. Lekki Phase 1, Lagos" class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+            </div>
+            <div>
+              <label for="prof-prop-price" class="block font-label text-label-sm text-light-on-surface mb-1">Asking Price (₦)</label>
+              <input id="prof-prop-price" type="text" placeholder="e.g. 4,500,000 / yr" class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0">
+            </div>
+            <div>
+              <label for="prof-prop-notes" class="block font-label text-label-sm text-light-on-surface mb-1">Additional Information (optional)</label>
+              <textarea id="prof-prop-notes" rows="2" placeholder="Any extra details for our managers..." class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0"></textarea>
+            </div>
+          </div>
+
+          <button type="button" onclick="submitProfileListingRequest()" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Send to Managers</span>
+          </button>
+
+          <div id="prof-listing-feedback" hidden class="rounded-sm bg-light-primary/10 border border-light-primary/20 p-gutter-md font-body text-body-md text-light-primary"></div>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Bottom App Navigation (Shell parity) -->
+    <nav aria-label="Main navigation" class="sticky bottom-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm">
+      <ul class="grid grid-cols-4 gap-gutter-xs">
+        <li>
+          <a href="../map-search/MapSearch.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">map</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Map</span>
+          </a>
+        </li>
+        <li>
+          <a href="../saved-alerts/SavedAlerts.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Saved</span>
+          </a>
+        </li>
+        <li>
+          <a href="../legal-service/LegalService.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">gavel</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Legal</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profile/Profile.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script data-stitch-original-script="cfccfa58c9f9d117===../../images/prop_3bed_apt.jpg|||3c4281768960d510===../../images/prop_ikoyi_land.jpg|||cc7854a3109dce81===../../images/prop_abuja_duplex.jpg|||ab75443004f65144===../../images/prop_ph_apt.jpg">
+    function setCityChipState(btn, selected) {
+      btn.classList.toggle('bg-light-primary', selected);
+      btn.classList.toggle('text-light-on-primary', selected);
+      btn.classList.toggle('bg-light-surface-container-low', !selected);
+      btn.classList.toggle('text-light-on-surface', !selected);
+      btn.classList.toggle('border', !selected);
+      btn.classList.toggle('border-light-outline-variant', !selected);
+    }
+
+    function toggleCity(btn) {
+      const isSelected = btn.classList.contains('bg-light-primary');
+      setCityChipState(btn, !isSelected);
+      applyCityFilter();
+    }
+
+    function selectAllCities() {
+      document.querySelectorAll('.city-chip').forEach(chip => setCityChipState(chip, true));
+      applyCityFilter();
+    }
+
+    function applyCityFilter() {
+      const selectedCities = Array.from(document.querySelectorAll('.city-chip.bg-light-primary'))
+        .map(chip => chip.getAttribute('data-city'));
+      const showAll = selectedCities.length === 0;
+
+      let chosenVisible = 0;
+      document.querySelectorAll('.prof-chosen-item').forEach(item => {
+        const city = item.getAttribute('data-city');
+        const match = showAll || selectedCities.includes(city);
+        item.hidden = !match;
+        if (match) chosenVisible++;
+      });
+      const chosenBadge = document.getElementById('profile-chosen-badge');
+      if (chosenBadge) chosenBadge.textContent = chosenVisible + ' selected';
+      const chosenEmpty = document.getElementById('profile-chosen-empty');
+      if (chosenEmpty) chosenEmpty.hidden = chosenVisible > 0;
+
+      document.querySelectorAll('#profile-chosen-cards .p-chosen-card').forEach(card => {
+        const city = card.getAttribute('data-city');
+        card.hidden = !(showAll || selectedCities.includes(city));
+      });
+
+      let listingsVisible = 0;
+      document.querySelectorAll('.prof-listing-item').forEach(item => {
+        const city = item.getAttribute('data-city');
+        const match = showAll || selectedCities.includes(city);
+        item.hidden = !match;
+        if (match) listingsVisible++;
+      });
+      const listingsBadge = document.getElementById('profile-listings-badge');
+      if (listingsBadge) listingsBadge.textContent = listingsVisible + ' on map';
+      const listingsEmpty = document.getElementById('profile-listings-empty');
+      if (listingsEmpty) listingsEmpty.hidden = listingsVisible > 0;
+    }
+
+    function toggleSettingsNote() {
+      const note = document.getElementById('settings-note');
+      if (note) note.hidden = !note.hidden;
+    }
+
+    function toggleLegalDeskNote() {
+      const note = document.getElementById('legal-desk-note');
+      if (note) note.hidden = !note.hidden;
+    }
+
+    const PROFILE_CHOSEN_DATA = {
+      lekki: {
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrD3SuGsnEREX1HhJfm6ZzhLekTZp6toUlFPYAv7Oy07E26lFQw22FyLu4YFVcy-2R3DXfXEDNRRaevGH8NoXRMcT2-HhRxqmWWnThmNWr3gmVd27ehcwsWSKQ4QD4J8gWCnlTHYc6jTY98Soid8OU5fWq9oZGAxIGQg-ROzDjT-DVyEQpzumeHjigQG6LRpL8piJaJHhIZ6wroHxLq8a2m_iNikZZB9bSyG4puUcVKchLo4OVcrAA',
+        area: 'Lekki Phase 1',
+        badge: 'Lawyer Verified',
+        price: '₦ 4.5M / yr',
+        title: '3-Bedroom Apartment, Lekki Phase 1',
+        address: 'Admiralty Way, Lekki Phase 1, Lagos',
+        specs: [
+          ['145 sqm', 'Area'],
+          ['3 Bed', 'Bedrooms'],
+          ['24/7', 'Power & Guard']
+        ],
+        summary: 'Spacious 3-bedroom all-en-suite apartment with fitted kitchen, guest toilet, and private balcony on Admiralty Way.',
+        bullets: [
+          '<strong>Rooms &amp; Interior:</strong> 3 en-suite bedrooms, large living/dining area, fitted kitchen, POP ceiling.',
+          '<strong>Power &amp; Water:</strong> Dedicated 24/7 generator, inverter backup, treated borehole water.',
+          '<strong>Compound &amp; Security:</strong> Gated estate with 24/7 uniformed guards, CCTV, parking for 2 cars.'
+        ]
+      },
+      ibejulekki: {
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCtrAbvuu-0kasERGe8W5NDRKQaQrW-PMhRflEBEtlf-kg6MMrDWa1hL2Lomu3U3ZJvTkvGSwaamaLWGysM7lqOOKhrTUs-j4dgklmw9RYucqeMPty6NX17IrWJCMso5rQ41-U4JuUqEFEkHH0aMeQSmOYLpvgGTGqGxHb5kL1h_4jdZgAPtY1TzILw7G5K3NgDau93NFCbr4_PaZmvx_WQPeUKNAlxCxcE_q5iLgKZ88PMq0hvbEL3yQ',
+        area: 'Ibeju-Lekki',
+        badge: 'Title Verified',
+        price: '₦ 18.5M',
+        title: '600 sqm Plot, Ibeju-Lekki',
+        address: 'Eleko Beach Road, Ibeju-Lekki, Lagos',
+        specs: [
+          ['600 sqm', 'Plot Size'],
+          ['C of O', 'Title'],
+          ['Dry Land', 'Topography']
+        ],
+        summary: 'Fenced, dry residential plot with verified Certificate of Occupancy (C of O) and perimeter survey near Eleko Beach Road.',
+        bullets: [
+          '<strong>Documentation:</strong> Verified C of O, registered survey plan, and Deed of Assignment ready.',
+          '<strong>Access &amp; Area:</strong> Paved access road, 5 mins to Lekki-Epe Expressway, developing gated layout.',
+          '<strong>Inspection:</strong> My Home surveyor and manager accompany every site inspection.'
+        ]
+      },
+      maitama: {
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDMlc4kHllbZ2G0YhT4LTAnHc62s5iFuvVdxmCuomOdA8URwywi9XBcmshYCvTP3NGwXUJGezuLrUwd5MWbUJ58lijHa1kafZCimW2BHzjLXbEVXsMPq0s_TkJYBXZ3_pvH9FX2cJql1o-wpUP1yBKsJyTLOxy1GLcqCJqVz_W9sbSWdms4VQNGTabkBgnx63zqiGjmaOD-Fe7q_UHzXU73--ecfzc8t0aTR1UXhDAKWRAFGlp5JPSp1_4',
+        area: 'Abuja • Maitama',
+        badge: 'Lawyer Verified',
+        price: '₦ 12M / yr',
+        title: '4-Bed Duplex, Maitama',
+        address: 'Mississippi Street, Maitama, Abuja',
+        specs: [
+          ['320 sqm', 'Area'],
+          ['4 Bed', 'Bedrooms'],
+          ['24/7', 'Power & Guard']
+        ],
+        summary: 'Executive 4-bedroom detached duplex with BQ, private compound, and solar-hybrid power in diplomatic Maitama.',
+        bullets: [
+          '<strong>Rooms &amp; Interior:</strong> 4 en-suite bedrooms, 2 living rooms, fitted kitchen, boys’ quarters.',
+          '<strong>Power &amp; Water:</strong> 24/7 power with solar + generator backup, borehole water.',
+          '<strong>Compound &amp; Security:</strong> Quiet diplomatic street, gated compound, uniformed security.'
+        ]
+      },
+      phgra: {
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrC6Nxb60iGPZ2-urdCS9Bu8mC1NG2W_hsQK8Q8Y4Uz2zztY3n7KTvbi7JTkNjBwjjb5H41wQ15YCxtZ61Cr6sRnhdUItA17ymgGbneCP7_d-MNyv25_7zsjZA0jzosqIywwKwH0znjRPt1ulx2BBEq6OCXQ5n4ALzF9nq7Pmxaj72Ppmx9dsptrzmYHeaCfGggBZzFAoClraCX35tZMn36slE82hVsSJpyktiIMOrinEWySJg8',
+        area: 'Port Harcourt • GRA Phase 2',
+        badge: 'Verified',
+        price: '₦ 3.2M / yr',
+        title: '2-Bed Apt, GRA Phase 2',
+        address: 'Tombia Street, GRA Phase 2, Port Harcourt',
+        specs: [
+          ['110 sqm', 'Area'],
+          ['2 Bed', 'Bedrooms'],
+          ['Gated', 'Estate']
+        ],
+        summary: 'Modern 2-bedroom apartment with steady power, AC units, and secure parking in New GRA Phase 2.',
+        bullets: [
+          '<strong>Rooms &amp; Interior:</strong> 2 en-suite bedrooms, open-plan living room, fitted kitchen.',
+          '<strong>Power &amp; Water:</strong> Dedicated estate generator, clean treated water.',
+          '<strong>Access &amp; Security:</strong> Paved street, 24/7 gated access.'
+        ]
+      }
+    };
+
+    let profileDetailOrigin = 'profile';
+
+    function openProfileChosen(key) {
+      if (key && PROFILE_CHOSEN_DATA[key]) {
+        openProfileChosenDetail(key, 'profile');
+        return;
+      }
+      const mainView = document.getElementById('profile-main-view');
+      const chosenView = document.getElementById('profile-chosen-view');
+      const detailView = document.getElementById('profile-chosen-detail-view');
+      const listingView = document.getElementById('profile-listing-view');
+      const feedback = document.getElementById('profile-chosen-feedback');
+      if (mainView) mainView.hidden = true;
+      if (detailView) detailView.hidden = true;
+      if (listingView) listingView.hidden = true;
+      if (chosenView) chosenView.hidden = false;
+      if (feedback) feedback.hidden = true;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openProfileChosenDetail(key, origin) {
+      const data = PROFILE_CHOSEN_DATA[key];
+      if (!data) return;
+      profileDetailOrigin = origin || 'profile';
+
+      const backLbl = document.getElementById('prof-detail-back-lbl');
+      if (backLbl) backLbl.textContent = profileDetailOrigin === 'chosen' ? 'Back to Chosen' : 'Back to Profile';
+
+      const heroImg = document.getElementById('prof-detail-hero-img');
+      if (heroImg) {
+        heroImg.src = data.img;
+        heroImg.alt = data.title;
+      }
+      document.getElementById('prof-detail-area-pill').textContent = data.area;
+      document.getElementById('prof-detail-badge').textContent = data.badge;
+      document.getElementById('prof-detail-price').textContent = data.price;
+      document.getElementById('prof-detail-title').textContent = data.title;
+      document.getElementById('prof-detail-address').textContent = data.address;
+      document.getElementById('prof-detail-spec-1-val').textContent = data.specs[0][0];
+      document.getElementById('prof-detail-spec-1-lbl').textContent = data.specs[0][1];
+      document.getElementById('prof-detail-spec-2-val').textContent = data.specs[1][0];
+      document.getElementById('prof-detail-spec-2-lbl').textContent = data.specs[1][1];
+      document.getElementById('prof-detail-spec-3-val').textContent = data.specs[2][0];
+      document.getElementById('prof-detail-spec-3-lbl').textContent = data.specs[2][1];
+      document.getElementById('prof-detail-summary').textContent = data.summary;
+      document.getElementById('prof-detail-bullets').innerHTML = data.bullets.map(b => '<p>• ' + b + '</p>').join('');
+
+      const bookingBox = document.getElementById('prof-detail-booking-box');
+      if (bookingBox) bookingBox.hidden = true;
+
+      document.getElementById('profile-main-view').hidden = true;
+      document.getElementById('profile-chosen-view').hidden = true;
+      document.getElementById('profile-listing-view').hidden = true;
+      document.getElementById('profile-chosen-detail-view').hidden = false;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function backFromProfileDetail() {
+      document.getElementById('profile-chosen-detail-view').hidden = true;
+      if (profileDetailOrigin === 'chosen') {
+        document.getElementById('profile-chosen-view').hidden = false;
+      } else {
+        document.getElementById('profile-main-view').hidden = false;
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function bookProfileChosenViewing() {
+      const box = document.getElementById('prof-detail-booking-box');
+      if (!box) return;
+      const title = document.getElementById('prof-detail-title').textContent;
+      box.textContent = 'Viewing request sent for ' + title + '! A My Home manager will contact you within 10 minutes.';
+      box.hidden = false;
+    }
+
+    function callProfileChosenManager() {
+      const box = document.getElementById('prof-detail-booking-box');
+      if (!box) return;
+      box.textContent = 'My Home Management Desk: +234 800 MY HOME (available 24/7 for viewings and documents).';
+      box.hidden = false;
+    }
+
+    function sendProfileChosenManagerMsg() {
+      const input = document.getElementById('prof-chosen-manager-msg');
+      const box = document.getElementById('prof-detail-booking-box');
+      if (!input || !box) return;
+      const text = input.value.trim();
+      if (!text) {
+        box.textContent = 'Please type a message for the manager first.';
+        box.hidden = false;
+        return;
+      }
+      box.textContent = 'Message sent to My Home Manager: "' + text + '" — reply expected within 10 minutes.';
+      box.hidden = false;
+      input.value = '';
+    }
+
+    function openProfileListingRequest() {
+      const mainView = document.getElementById('profile-main-view');
+      const chosenView = document.getElementById('profile-chosen-view');
+      const detailView = document.getElementById('profile-chosen-detail-view');
+      const listingView = document.getElementById('profile-listing-view');
+      const feedback = document.getElementById('prof-listing-feedback');
+      if (mainView) mainView.hidden = true;
+      if (chosenView) chosenView.hidden = true;
+      if (detailView) detailView.hidden = true;
+      if (listingView) listingView.hidden = false;
+      if (feedback) feedback.hidden = true;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function closeProfileSubviews() {
+      const mainView = document.getElementById('profile-main-view');
+      const chosenView = document.getElementById('profile-chosen-view');
+      const detailView = document.getElementById('profile-chosen-detail-view');
+      const listingView = document.getElementById('profile-listing-view');
+      if (chosenView) chosenView.hidden = true;
+      if (detailView) detailView.hidden = true;
+      if (listingView) listingView.hidden = true;
+      if (mainView) mainView.hidden = false;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function removeProfileChosen(btn) {
+      const card = btn.closest('.p-chosen-card');
+      if (card) card.remove();
+      const remaining = document.querySelectorAll('#profile-chosen-cards .p-chosen-card').length;
+      const badge = document.getElementById('profile-chosen-badge');
+      if (badge) badge.textContent = remaining + ' selected';
+      if (remaining === 0) {
+        const feedback = document.getElementById('profile-chosen-feedback');
+        if (feedback) {
+          feedback.textContent = 'No chosen properties left. Browse the Map to add properties.';
+          feedback.hidden = false;
+        }
+      }
+    }
+
+    function submitProfileListingRequest() {
+      const typeEl = document.getElementById('prof-prop-type');
+      const areaEl = document.getElementById('prof-prop-area');
+      const priceEl = document.getElementById('prof-prop-price');
+      const notesEl = document.getElementById('prof-prop-notes');
+      const feedback = document.getElementById('prof-listing-feedback');
+
+      const propType = typeEl ? typeEl.value : 'Property';
+      const area = areaEl ? areaEl.value.trim() : '';
+      const price = priceEl ? priceEl.value.trim() : '';
+
+      if (!area) {
+        if (feedback) {
+          feedback.textContent = 'Please enter the property area and address before sending.';
+          feedback.hidden = false;
+        }
+        return;
+      }
+
+      if (feedback) {
+        const priceNote = price ? ' (' + price + ')' : '';
+        feedback.textContent = 'Request for ' + propType + ' in ' + area + priceNote + ' sent to My Home Managers.';
+        feedback.hidden = false;
+      }
+
+      if (areaEl) areaEl.value = '';
+      if (priceEl) priceEl.value = '';
+      if (notesEl) notesEl.value = '';
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Home — Broker &amp; Agency Partnership</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#0F6B4B',
+        'warning': '#D97706',
+        'pin-rent': '#FACC15',
+        'pin-selected': '#DC2626',
+        'pin-ring': '#F87171',
+        'bird-navy': '#0F172A',
+        'bird-slate': '#1E293B',
+        'lion-cream': '#FEF3C7',
+        'light-primary': '#005137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6B4B',
+        'light-on-primary-container': '#97E9C0',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#76302F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#934745',
+        'light-on-tertiary-container': '#FFCCC8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D7DBD6',
+        'light-surface-bright': '#F7FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A72',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#86D7AF',
+        'dark-primary': '#86D7AF',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#0F6B4B',
+        'dark-on-primary-container': '#97E9C0',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB3AF',
+        'dark-on-tertiary': '#591B1B',
+        'dark-tertiary-container': '#934745',
+        'dark-on-tertiary-container': '#FFCCC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#106C4B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif Caption"', 'sans-serif'],
+        'headline': ['"PT Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-price': ['15px', { lineHeight: '20px', letterSpacing: '-0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif+Caption&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="relative min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface overflow-x-hidden flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <a href="../map-search/MapSearch.html" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">map</span>
+          <span data-design-text-token="label-sm">Map</span>
+        </a>
+        <div class="min-w-0">
+          <h1 class="font-display text-headline-md text-light-on-surface truncate" data-design-text-token="headline-md">For Brokers</h1>
+          <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">My Home • #1 Property Bank</p>
+        </div>
+      </div>
+      <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary/10 text-light-secondary font-label text-label-sm shrink-0" data-design-text-token="label-sm">
+        Partners
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg space-y-gutter-lg">
+
+      <!-- Broker Value Proposition Card -->
+      <section aria-label="Broker partnership" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="space-y-gutter-xs">
+            <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm" data-design-text-token="label-sm">
+              Nigeria Partner Network
+            </span>
+            <h2 class="font-display text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Pool verified listings and close deals faster
+            </h2>
+          </div>
+          <span class="material-symbols-outlined text-[28px] text-light-primary shrink-0" aria-hidden="true">groups</span>
+        </div>
+
+        <ul class="space-y-gutter-sm">
+          <li class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-[18px] text-light-primary mt-0.5 shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+            <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+              Access to the shared My Home property bank and active leads from verified clients.
+            </p>
+          </li>
+          <li class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-[18px] text-light-primary mt-0.5 shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+            <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+              Legal title verification and guaranteed commission protection under a formal partner agreement.
+            </p>
+          </li>
+        </ul>
+
+        <button type="button" onclick="showBrokerContact()" class="w-full inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">support_agent</span>
+          <span data-design-text-token="label-sm">Contact Broker Curator</span>
+        </button>
+
+        <div id="broker-contact-note" hidden class="rounded-sm bg-light-primary/10 border border-light-primary/20 p-gutter-sm font-body text-body-md text-light-primary">
+          My Home Partner Desk: +234 800 237 9900 • agency onboarding in 1 day.
+        </div>
+      </section>
+
+      <!-- Broker Partner Registration Form -->
+      <section aria-label="Broker application" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+        <div>
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Join as a Broker / Agency</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Submit properties to the My Home bank and work with verified clients.</p>
+        </div>
+
+        <form onsubmit="event.preventDefault(); submitBrokerForm();" class="space-y-gutter-md">
+          <div>
+            <label for="br-name" class="block font-label text-label-sm text-light-on-surface mb-1">Name or Agency Name</label>
+            <input id="br-name" type="text" placeholder="e.g. Lagos Prime Realty" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div>
+              <label for="br-city" class="block font-label text-label-sm text-light-on-surface mb-1">Primary City</label>
+              <select id="br-city" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface">
+                <option value="lagos">Lagos</option>
+                <option value="abuja">Abuja</option>
+                <option value="ph">Port Harcourt</option>
+                <option value="multi">Multiple Cities</option>
+              </select>
+            </div>
+            <div>
+              <label for="br-count" class="block font-label text-label-sm text-light-on-surface mb-1">Listings in Portfolio</label>
+              <select id="br-count" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface">
+                <option value="5">1–10 properties</option>
+                <option value="25">10–50 properties</option>
+                <option value="50">50+ properties</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div>
+              <label for="br-phone" class="block font-label text-label-sm text-light-on-surface mb-1">Phone / WhatsApp</label>
+              <input id="br-phone" type="tel" placeholder="+234 803 ..." class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-mono text-body-md text-light-on-surface tabular-nums">
+            </div>
+            <div>
+              <label for="br-id" class="block font-label text-label-sm text-light-on-surface mb-1">CAC / ID (optional)</label>
+              <input id="br-id" type="text" placeholder="e.g. RC-123456" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-mono text-body-md text-light-on-surface tabular-nums">
+            </div>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <button id="br-submit-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="submitBrokerForm()" class="w-full inline-flex items-center justify-center gap-gutter-xs py-gutter-md px-gutter-lg rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">handshake</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Become a My Home Partner</span>
+          </button>
+
+          <div id="br-success" hidden class="rounded-sm bg-light-primary/10 border border-light-primary/20 p-gutter-md space-y-gutter-xs">
+            <p id="br-success-title" class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Broker Request #MH-BRK-118 Received</p>
+            <p id="br-success-body" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+              After a quick curator check, you will gain access to upload listings to the shared My Home property bank.
+            </p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- Bottom App Navigation -->
+    <nav aria-label="Main navigation" class="sticky bottom-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm">
+      <ul class="grid grid-cols-4 gap-gutter-xs">
+        <li>
+          <a href="../map-search/MapSearch.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">map</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Map</span>
+          </a>
+        </li>
+        <li>
+          <a href="../saved-alerts/SavedAlerts.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Saved</span>
+          </a>
+        </li>
+        <li>
+          <a href="../legal-service/LegalService.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">gavel</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Legal</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profile/Profile.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script>
+    function showBrokerContact() {
+      const note = document.getElementById('broker-contact-note');
+      note.hidden = !note.hidden;
+    }
+
+    function submitBrokerForm() {
+      const name = (document.getElementById('br-name').value || '').trim() || 'Partner Agency';
+      const cityEl = document.getElementById('br-city');
+      const cityText = cityEl ? cityEl.options[cityEl.selectedIndex].text : 'Lagos';
+      const ticketId = 'MH-BRK-' + Math.floor(100 + Math.random() * 899);
+
+      const box = document.getElementById('br-success');
+      const title = document.getElementById('br-success-title');
+      const body = document.getElementById('br-success-body');
+      if (title) title.textContent = 'Broker Request #' + ticketId + ' Received';
+      if (body) body.textContent = name + ' (' + cityText + '): after a quick curator check, you will gain access to upload listings to the shared My Home property bank.';
+      box.hidden = false;
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  </script>
+
+
+</body></html>

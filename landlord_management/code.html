@@ -1,0 +1,412 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Home — For Landlords: Management &amp; Agreement</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#0F6B4B',
+        'warning': '#D97706',
+        'pin-rent': '#FACC15',
+        'pin-selected': '#DC2626',
+        'pin-ring': '#F87171',
+        'bird-navy': '#0F172A',
+        'bird-slate': '#1E293B',
+        'lion-cream': '#FEF3C7',
+        'light-primary': '#005137',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F6B4B',
+        'light-on-primary-container': '#97E9C0',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#76302F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#934745',
+        'light-on-tertiary-container': '#FFCCC8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF5',
+        'light-on-background': '#181D1A',
+        'light-surface': '#F7FAF5',
+        'light-surface-dim': '#D7DBD6',
+        'light-surface-bright': '#F7FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F0',
+        'light-surface-container': '#EBEFEA',
+        'light-surface-container-high': '#E5E9E4',
+        'light-surface-container-highest': '#E0E3DF',
+        'light-on-surface': '#181D1A',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A72',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#2D312E',
+        'light-inverse-on-surface': '#EEF2ED',
+        'light-inverse-primary': '#86D7AF',
+        'dark-primary': '#86D7AF',
+        'dark-on-primary': '#003825',
+        'dark-primary-container': '#0F6B4B',
+        'dark-on-primary-container': '#97E9C0',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB3AF',
+        'dark-on-tertiary': '#591B1B',
+        'dark-tertiary-container': '#934745',
+        'dark-on-tertiary-container': '#FFCCC8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101412',
+        'dark-on-background': '#E0E3DF',
+        'dark-surface': '#101412',
+        'dark-surface-dim': '#101412',
+        'dark-surface-bright': '#363A37',
+        'dark-surface-container-lowest': '#0B0F0D',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#313633',
+        'dark-on-surface': '#E0E3DF',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#89938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E0E3DF',
+        'dark-inverse-on-surface': '#2D312E',
+        'dark-inverse-primary': '#106C4B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"PT Serif Caption"', 'sans-serif'],
+        'headline': ['"PT Sans"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'mono-price': ['15px', { lineHeight: '20px', letterSpacing: '-0.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif+Caption&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="relative min-h-[884px] w-full max-w-[390px] mx-auto bg-light-surface overflow-x-hidden flex flex-col justify-between" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <a href="../map-search/MapSearch.html" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">map</span>
+          <span data-design-text-token="label-sm">Map</span>
+        </a>
+        <div class="min-w-0">
+          <h1 class="font-display text-headline-md text-light-on-surface truncate" data-design-text-token="headline-md">For Landlords</h1>
+          <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">My Home • Management &amp; Contract</p>
+        </div>
+      </div>
+      <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary/10 text-light-primary font-label text-label-sm shrink-0" data-design-text-token="label-sm">
+        Zero hassle
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg space-y-gutter-lg">
+
+      <!-- Direct Contact Card for Landlords -->
+      <section aria-label="Direct contact with My Home team" class="rounded-md bg-light-primary text-light-on-primary p-gutter-lg space-y-gutter-md shadow-sm">
+        <div class="space-y-gutter-xs">
+          <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/15 text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">
+            Direct Landlord Desk
+          </span>
+          <h2 class="font-display text-headline-lg text-light-on-primary text-balance" data-design-text-token="headline-lg">
+            Put your property under My Home management
+          </h2>
+          <p class="font-body text-body-md text-light-on-primary/90 text-pretty" data-design-text-token="body-md">
+            We handle marketing, verified tenant screening, tenancy agreements, rent collection, and maintenance by our vetted artisans.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" onclick="showDirectCall()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-primary font-label text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+            <span data-design-text-token="label-sm">Call Us Directly</span>
+          </button>
+          <button type="button" onclick="openManagerChat()" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-on-primary/15 text-light-on-primary font-label text-label-sm hover:bg-light-on-primary/25 transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-sm">Chat with Manager</span>
+          </button>
+        </div>
+
+        <div id="direct-call-note" hidden class="rounded-sm bg-light-on-primary/15 p-gutter-sm font-body text-body-md text-light-on-primary">
+          My Home Direct Line: +234 800 237 4539 • property manager available 24/7.
+        </div>
+
+        <div id="manager-chat-box" hidden class="rounded-sm bg-light-surface-container-lowest text-light-on-surface p-gutter-sm space-y-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs border-b border-light-outline-variant pb-1">
+            <span class="font-label text-label-sm text-light-primary">Property Manager • Online</span>
+            <button type="button" onclick="document.getElementById(&#39;manager-chat-box&#39;).hidden = true" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface">Close</button>
+          </div>
+          <div id="manager-chat-feed" class="space-y-1 max-h-36 overflow-y-auto font-body text-body-md">
+            <div class="rounded-sm bg-light-surface-container-low p-gutter-xs text-light-on-surface">
+              Hello! Share your property area or ask about management fees and tenancy contracts.
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-xs">
+            <input id="manager-chat-input" type="text" placeholder="Write a message..." class="flex-1 rounded-full bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-1 font-body text-body-md text-light-on-surface">
+            <button type="button" onclick="sendManagerChatMsg()" class="px-gutter-md py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0">
+              Send
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Management & Contract Application Form -->
+      <section aria-label="Property management application form" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg space-y-gutter-md">
+        <div>
+          <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Management &amp; Agreement Request</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Enter your property details — we will prepare your management agreement.</p>
+        </div>
+
+        <form onsubmit="event.preventDefault(); submitLandlordContract();" class="space-y-gutter-md">
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div>
+              <label for="ll-city" class="block font-label text-label-sm text-light-on-surface mb-1">City</label>
+              <select id="ll-city" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface">
+                <option value="lagos">Lagos</option>
+                <option value="abuja">Abuja</option>
+                <option value="ph">Port Harcourt</option>
+                <option value="other">Other City</option>
+              </select>
+            </div>
+            <div>
+              <label for="ll-type" class="block font-label text-label-sm text-light-on-surface mb-1">Property Type</label>
+              <select id="ll-type" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface">
+                <option value="apt">Flat / Apartment</option>
+                <option value="duplex">Duplex / House</option>
+                <option value="land">Land Plot</option>
+                <option value="comm">Commercial</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="ll-address" class="block font-label text-label-sm text-light-on-surface mb-1">Area &amp; Property Address</label>
+            <input id="ll-address" type="text" placeholder="e.g. Lekki Phase 1, Admiralty Way" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface">
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div>
+              <label for="ll-goal" class="block font-label text-label-sm text-light-on-surface mb-1">Service Type</label>
+              <select id="ll-goal" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface">
+                <option value="manage">Rent + Management</option>
+                <option value="sell">Sell via My Home</option>
+                <option value="repair">Manage + Renovate</option>
+              </select>
+            </div>
+            <div>
+              <label for="ll-price" class="block font-label text-label-sm text-light-on-surface mb-1">Expected Price (₦)</label>
+              <input id="ll-price" type="text" placeholder="₦ 5.0M / yr" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-mono text-body-md text-light-on-surface tabular-nums">
+            </div>
+          </div>
+
+          <div class="space-y-gutter-xs">
+            <p class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Include in agreement:</p>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="checkbox" checked class="rounded-sm border-light-outline-variant text-light-primary focus:ring-0">
+              <span class="font-body text-body-md text-light-on-surface">Tenant sourcing &amp; viewings without owner involvement</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="checkbox" checked class="rounded-sm border-light-outline-variant text-light-primary focus:ring-0">
+              <span class="font-body text-body-md text-light-on-surface">Facility maintenance &amp; vetted artisan repairs</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm cursor-pointer">
+              <input type="checkbox" checked class="rounded-sm border-light-outline-variant text-light-primary focus:ring-0">
+              <span class="font-body text-body-md text-light-on-surface">Legal agreement drafting &amp; rent collection</span>
+            </label>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div>
+              <label for="ll-name" class="block font-label text-label-sm text-light-on-surface mb-1">Your Name</label>
+              <input id="ll-name" type="text" placeholder="Owner&#39;s name" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-body text-body-md text-light-on-surface">
+            </div>
+            <div>
+              <label for="ll-phone" class="block font-label text-label-sm text-light-on-surface mb-1">Phone / WhatsApp</label>
+              <input id="ll-phone" type="tel" placeholder="+234 803 ..." class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs font-mono text-body-md text-light-on-surface tabular-nums">
+            </div>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <button id="ll-submit-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="submitLandlordContract()" class="w-full inline-flex items-center justify-center gap-gutter-xs py-gutter-md px-gutter-lg rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">assignment_turned_in</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Submit &amp; Prepare Agreement</span>
+          </button>
+
+          <div id="ll-success" hidden class="rounded-sm bg-light-primary/10 border border-light-primary/20 p-gutter-md space-y-gutter-xs">
+            <p id="ll-success-title" class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Request #MH-MGT-409 Created</p>
+            <p id="ll-success-body" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+              Our property manager and lawyer are preparing your management agreement. We will contact you within 15 minutes.
+            </p>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <!-- Bottom App Navigation -->
+    <nav aria-label="Main navigation" class="sticky bottom-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm">
+      <ul class="grid grid-cols-4 gap-gutter-xs">
+        <li>
+          <a href="../map-search/MapSearch.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">map</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Map</span>
+          </a>
+        </li>
+        <li>
+          <a href="../saved-alerts/SavedAlerts.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Saved</span>
+          </a>
+        </li>
+        <li>
+          <a href="../legal-service/LegalService.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">gavel</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Legal</span>
+          </a>
+        </li>
+        <li>
+          <a href="../profile/Profile.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script>
+    function showDirectCall() {
+      const box = document.getElementById('direct-call-note');
+      box.hidden = !box.hidden;
+    }
+
+    function openManagerChat() {
+      const chatBox = document.getElementById('manager-chat-box');
+      chatBox.hidden = false;
+      const input = document.getElementById('manager-chat-input');
+      if (input) input.focus();
+    }
+
+    function sendManagerChatMsg() {
+      const input = document.getElementById('manager-chat-input');
+      const feed = document.getElementById('manager-chat-feed');
+      const msg = (input.value || '').trim();
+      if (!msg) return;
+
+      const userBubble = document.createElement('div');
+      userBubble.className = 'rounded-sm bg-light-primary text-light-on-primary p-gutter-xs ml-6';
+      userBubble.textContent = msg;
+      feed.appendChild(userBubble);
+      input.value = '';
+
+      setTimeout(() => {
+        const reply = document.createElement('div');
+        reply.className = 'rounded-sm bg-light-surface-container-low p-gutter-xs text-light-on-surface mr-6';
+        reply.textContent = 'Received! A dedicated My Home property manager is reviewing your message and will reply shortly.';
+        feed.appendChild(reply);
+        feed.scrollTop = feed.scrollHeight;
+      }, 300);
+    }
+
+    function submitLandlordContract() {
+      const cityEl = document.getElementById('ll-city');
+      const cityText = cityEl ? cityEl.options[cityEl.selectedIndex].text : 'Lagos';
+      const address = (document.getElementById('ll-address').value || '').trim() || cityText;
+      const owner = (document.getElementById('ll-name').value || '').trim() || 'Property Owner';
+      const ticketId = 'MH-MGT-' + Math.floor(400 + Math.random() * 599);
+
+      const box = document.getElementById('ll-success');
+      const title = document.getElementById('ll-success-title');
+      const body = document.getElementById('ll-success-body');
+      if (title) title.textContent = 'Request #' + ticketId + ' Created';
+      if (body) body.textContent = owner + ' (' + address + '): our property manager and lawyer are preparing your management agreement and will contact you within 15 minutes.';
+      box.hidden = false;
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  </script>
+
+
+</body></html>
